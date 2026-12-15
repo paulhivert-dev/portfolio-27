@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Hivert — homepage, piste 2</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400&family=Quicksand:wght@300;400&family=Varela+Round&family=Nunito:wght@200;300&family=M+PLUS+Rounded+1c:wght@300&family=Fredoka:wght@300&family=Outfit:wght@200;300&family=Unbounded:wght@200&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette relevée sur la référence : bleu-charbon brumeux + champagne métallique */
+  --bg:#0e1317;
+  --bg-deep:#070a0c;
+  --fog:#9fb0bd;
+  --fg:#e9edf0;
+  --muted:#8b98a3;
+  --champagne:#cfdcea;   /* accent froid : liens, numéros, survols */
+  --line:rgba(159,176,189,.16);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --f-display:"Comfortaa",sans-serif;
+  --f-body:"Jost","Helvetica Neue",sans-serif;
+  /* Blanc froid, léger dégradé vertical : à cette graisse, les reflets du métal
+     cassaient le trait. Plus net, plus contemporain. */
+  --metal:linear-gradient(180deg,#ffffff 0%,#f1f6fb 40%,#cfdce9 78%,#b4c6d8 100%);
+  --metal-glow:rgba(196,220,245,.2);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg-deep);scroll-behavior:smooth}
+body{margin:0;color:var(--fg);font-family:var(--f-body);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--champagne);color:#0b0f12}
+
+/* ---------- Fond : brume + volute floue ---------- */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;
+  background:radial-gradient(120% 90% at 62% 14%,#27323b 0%,#19222a 34%,#0f151a 62%,#080b0e 100%)}
+.bg .fog{position:absolute;inset:-20%;filter:blur(70px);opacity:.85;
+  background:
+    radial-gradient(38% 46% at 66% 20%, rgba(203,221,233,.40) 0%, rgba(150,175,194,.15) 45%, transparent 72%),
+    radial-gradient(30% 34% at 32% 64%, rgba(132,158,178,.18) 0%, transparent 70%)}
+.bg .swirl{position:absolute;left:50%;top:40%;width:130vmin;height:60vmin;
+  transform:translate(-50%,-50%) rotate(-14deg);border-radius:50%;filter:blur(46px);opacity:.45;
+  background:
+    radial-gradient(closest-side, rgba(226,236,243,.28), rgba(160,186,204,.11) 55%, transparent 78%),
+    radial-gradient(closest-side at 30% 60%, rgba(120,150,172,.2), transparent 70%)}
+.bg .vignette{position:absolute;inset:0;background:radial-gradient(120% 95% at 55% 34%, transparent 46%, rgba(4,6,8,.8) 100%)}
+.bg .grain{position:absolute;inset:0;background-image:var(--grain);background-size:200px 200px;opacity:.14}
+
+/* ---------- Primitives ---------- */
+.wrap{width:min(78rem,100% - clamp(2.5rem,8vw,7rem));margin-inline:auto}
+.eyebrow{display:flex;align-items:center;gap:1rem;margin:0 0 3.4rem;
+  font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
+.eyebrow b{font-weight:400;color:var(--champagne)}
+.eyebrow i{flex:1;height:1px;background:var(--line);font-style:normal}
+.metal{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 18px rgba(0,0,0,.5)) drop-shadow(0 0 34px var(--metal-glow))}
+.metal--flat{background:none;color:var(--flat,#e9f0f7);filter:drop-shadow(0 2px 16px rgba(0,0,0,.45))}
+.display{font-family:var(--f-display);font-weight:300;letter-spacing:-.058em;line-height:1.02}
+section{padding-block:clamp(6rem,13vh,10rem);position:relative}
+
+/* ---------- Header ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+  padding:1.5rem clamp(1.25rem,4vw,3.5rem);transition:background .4s,backdrop-filter .4s,border-color .4s;
+  border-bottom:1px solid transparent}
+header.sticky{background:rgba(10,14,17,.72);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.brand{font-family:var(--f-display);font-weight:300;font-size:.86rem;letter-spacing:-.01em;color:var(--fg)}
+header nav{display:flex;gap:clamp(.9rem,2.1vw,2.1rem)}
+header nav a{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);transition:color .3s;white-space:nowrap}
+header nav a:hover{color:var(--champagne)}
+.burger{display:none;width:2.4rem;height:2.4rem;align-items:center;justify-content:center;background:none;border:0;
+  color:var(--fg);cursor:pointer;padding:0}
+.burger span{display:block;width:1.4rem;height:9px;position:relative}
+.burger i{position:absolute;left:0;width:100%;height:1px;background:currentColor;transition:transform .3s,opacity .25s,top .3s}
+.burger i:nth-child(1){top:0}.burger i:nth-child(2){top:8px}
+.burger[aria-expanded="true"] i:nth-child(1){top:4px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){top:4px;transform:rotate(-45deg)}
+@media(max-width:900px){header nav{display:none}.burger{display:flex}}
+.mobile-menu{position:fixed;inset:0;z-index:25;background:rgba(8,11,14,.97);backdrop-filter:blur(8px);
+  display:flex;flex-direction:column;justify-content:center;gap:1.5rem;padding:5rem clamp(1.5rem,6vw,3rem)}
+.mobile-menu[hidden]{display:none}
+.mobile-menu a{font-family:var(--f-display);font-weight:300;font-size:1.5rem;letter-spacing:-.03em;color:var(--fg)}
+.mobile-menu a:hover{color:var(--champagne)}
+body.menu-open{overflow:hidden}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:7rem clamp(1.5rem,5vw,4rem) 6rem;text-align:center;position:relative}
+.hero .kicker{margin:0 0 2.4rem;font-size:.6rem;letter-spacing:.62em;text-transform:uppercase;color:var(--fog);opacity:.75}
+.hero h1{margin:0;font-size:clamp(2.5rem,9.8vw,7.4rem);letter-spacing:-.07em}
+.hero .rule{width:min(46rem,80%);height:1px;margin:3rem 0 2.1rem;
+  background:linear-gradient(90deg,transparent,rgba(190,206,218,.35),transparent)}
+.hero .sub{margin:0;font-size:.64rem;letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
+.hero .lede{max-width:34rem;margin:2.4rem auto 0;font-size:.72rem;line-height:2.1;letter-spacing:.15em;
+  text-transform:uppercase;color:rgba(155,170,182,.72)}
+.scroll{position:absolute;bottom:2.2rem;left:50%;transform:translateX(-50%);font-size:.56rem;letter-spacing:.4em;
+  text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.scroll i{display:block;width:1px;height:2.4rem;background:linear-gradient(180deg,rgba(180,196,208,.6),transparent)}
+
+/* ---------- À propos ---------- */
+.about{display:grid;grid-template-columns:1fr;gap:clamp(2.5rem,5vw,4.5rem);align-items:start}
+@media(min-width:900px){.about{grid-template-columns:.8fr 1fr}}
+.portrait{position:relative;aspect-ratio:4/5;overflow:hidden;background:#11171c;border:1px solid var(--line)}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.92)}
+.portrait::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(14,19,23,0) 45%,rgba(10,14,18,.75) 100%),
+             radial-gradient(70% 60% at 70% 10%,rgba(190,214,230,.16),transparent 70%)}
+.about h2{margin:0 0 1.6rem;font-size:clamp(1.8rem,4.4vw,3rem)}
+.about p{margin:0 0 1.2rem;font-size:.9rem;line-height:1.95;color:rgba(200,210,218,.76);max-width:38rem}
+.about .roles{margin:0 0 2.4rem;font-size:.6rem;letter-spacing:.38em;text-transform:uppercase;color:var(--champagne)}
+.about p.label,.label{margin:3.4rem 0 1.2rem;font-size:.58rem;letter-spacing:.4em;text-transform:uppercase;color:var(--muted)}
+.soft{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.soft button{font:inherit;cursor:pointer;background:none;color:rgba(222,230,236,.85);
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;font-size:.72rem;letter-spacing:.1em;
+  transition:border-color .3s,color .3s,background .3s}
+.soft button:hover,.soft button[aria-expanded="true"]{border-color:rgba(217,194,160,.55);color:var(--champagne);
+  background:rgba(217,194,160,.06)}
+.soft .pct{display:none;margin-left:.5rem;color:var(--champagne);font-size:.64rem;letter-spacing:.12em}
+.soft button[aria-expanded="true"] .pct{display:inline}
+.soft .bar{display:none;height:1px;margin-top:.5rem;background:rgba(159,176,189,.2);overflow:hidden}
+.soft button[aria-expanded="true"] .bar{display:block}
+.soft button[aria-expanded="true"] .bar::after{content:"";display:block;height:100%;width:var(--lvl);
+  background:var(--champagne);animation:grow .7s cubic-bezier(.16,1,.3,1) both}
+@keyframes grow{from{width:0}to{width:var(--lvl)}}
+.skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;column-gap:1.6rem;row-gap:.6rem}
+.skills li{font-size:.76rem;letter-spacing:.08em;color:rgba(200,210,218,.76)}
+
+/* ---------- Projets ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.grid{grid-template-columns:repeat(3,1fr)}}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0d1216;display:flex;flex-direction:column;
+  justify-content:flex-end;padding:1.6rem}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  filter:grayscale(1) brightness(.5) contrast(1.05);transform:scale(1.02);
+  transition:transform 1.1s cubic-bezier(.16,1,.3,1),filter .9s,opacity .9s;opacity:.7}
+.tile::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,14,18,.25) 0%,rgba(10,14,18,.55) 55%,rgba(8,11,14,.92) 100%)}
+.tile:hover img{transform:scale(1.07);filter:grayscale(.1) brightness(.72);opacity:.95}
+.tile > *{position:relative;z-index:1}
+.tile .num{position:absolute;top:1.4rem;right:1.5rem;font-size:.58rem;letter-spacing:.2em;color:var(--champagne);
+  z-index:1;opacity:.8}
+.tile .name{font-family:var(--f-display);font-weight:300;font-size:1.26rem;letter-spacing:-.03em;transition:color .35s}
+.tile:hover .name{color:var(--champagne)}
+.tile .see{margin-top:.6rem;font-size:.56rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);
+  display:flex;align-items:center;gap:.6rem}
+.tile .see span{display:block;width:1.6rem;height:1px;background:currentColor;transition:width .4s}
+.tile:hover .see span{width:2.8rem}
+
+/* ---------- CTA ---------- */
+.cta{text-align:center}
+.cta h2{margin:0 auto;max-width:22ch;font-size:clamp(1.7rem,4.6vw,3.2rem)}
+.cta p{margin:1.8rem auto 0;max-width:34rem;font-size:.78rem;line-height:2;letter-spacing:.12em;
+  text-transform:uppercase;color:rgba(155,170,182,.7)}
+.btn{display:inline-flex;align-items:center;gap:.9rem;margin-top:2.8rem;padding:.95rem 2.1rem;
+  border:1px solid rgba(217,194,160,.42);border-radius:999px;color:var(--champagne);
+  font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;
+  transition:background .35s,border-color .35s,color .35s}
+.btn:hover{background:rgba(217,194,160,.1);border-color:rgba(217,194,160,.75);color:#f3e6d2}
+
+/* ---------- Contact ---------- */
+footer{padding-block:clamp(5rem,11vh,8rem) 3rem}
+footer h2{margin:0 0 2.6rem;font-size:clamp(2rem,7vw,4.6rem)}
+.coord{display:flex;flex-wrap:wrap;gap:.6rem 3rem;margin:0 0 4rem}
+.coord a{font-size:.86rem;letter-spacing:.1em;color:rgba(200,210,218,.8);transition:color .3s}
+.coord a:hover{color:var(--champagne)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:1.8rem;border-top:1px solid var(--line);
+  font-size:.56rem;letter-spacing:.26em;text-transform:uppercase;color:rgba(139,152,163,.65)}
+
+/* ---------- Apparitions ---------- */
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(20px);
+    transition:opacity 1.1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  .hero .reveal{transition-delay:var(--d,0s)}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="fog"></div><div class="swirl"></div><div class="vignette"></div><div class="grain"></div>
+</div>
+
+<header id="hdr">
+  <a class="brand" href="#top">paul hivert</a>
+  <nav>
+    <a href="#">logos</a><a href="#">affiches</a><a href="#">motion</a><a href="#">instagram</a>
+    <a href="#">photographie</a><a href="#">prints</a><a href="#contact">contact</a>
+  </nav>
+  <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mm">
+    <span><i></i><i></i></span>
+  </button>
+</header>
+<div class="mobile-menu" id="mm" hidden>
+  <a href="#">logos</a><a href="#">affiches</a><a href="#">motion designs</a><a href="#">visuels instagram</a>
+  <a href="#">photographie</a><a href="#">projets prints</a><a href="#contact">contact</a>
+</div>
+
+<section class="hero" id="top">
+  <p class="kicker reveal" style="--d:.05s">Portfolio — 2026</p>
+  <h1 class="display metal reveal" style="--d:.2s">paul hivert</h1>
+  <div class="rule reveal" style="--d:.35s"></div>
+  <p class="sub reveal" style="--d:.35s">Directeur artistique &nbsp;·&nbsp; Chef de projets</p>
+  <p class="lede reveal" style="--d:.5s">Identités, affiches, motion design et photographie. Je construis des images qui tiennent debout toutes seules.</p>
+  <a class="scroll reveal" style="--d:.65s" href="#a-propos"><i></i>Découvrir</a>
+</section>
+
+<section id="a-propos">
+  <div class="wrap">
+    <p class="eyebrow reveal"><b>01</b> — à propos <i></i></p>
+    <div class="about">
+      <div class="portrait reveal">
+        <img src="assets/img/projects/_portrait.jpg" alt="Portrait de Paul Hivert">
+      </div>
+      <div>
+        <h2 class="display metal reveal">paul</h2>
+        <p class="roles reveal">Directeur artistique &nbsp;·&nbsp; Chef de projets</p>
+        <p class="reveal">Cela fait désormais 26 ans que je peaufine ce portfolio. En effet, je suis né le 20 novembre 1999 à Saint-Nazaire. Passé 18 ans, je débarque au sein du navire LISAA afin d’entreprendre une prépa Arts Appliqués avant de continuer sur un Bachelor Design Graphique.</p>
+        <p class="reveal">Depuis mes débuts en graphisme, j’ai été habitué à pratiquer dans tous les domaines : logos, affiches, vidéos, flyers, motion design, brochures, cartes de visites, packaging, mais aussi de la vidéo, de la photographie et tout ce qui existe dans les domaines du design graphique.</p>
+
+        <p class="label reveal">Logiciels</p>
+        <ul class="soft reveal">
+          <li><button type="button" aria-expanded="false" style="--lvl:95%">Photoshop<span class="pct">95</span><span class="bar"></span></button></li>
+          <li><button type="button" aria-expanded="false" style="--lvl:90%">Illustrator<span class="pct">90</span><span class="bar"></span></button></li>
+          <li><button type="button" aria-expanded="false" style="--lvl:88%">Indesign<span class="pct">88</span><span class="bar"></span></button></li>
+          <li><button type="button" aria-expanded="false" style="--lvl:85%">Lightroom<span class="pct">85</span><span class="bar"></span></button></li>
+          <li><button type="button" aria-expanded="false" style="--lvl:90%">Premiere Pro<span class="pct">90</span><span class="bar"></span></button></li>
+          <li><button type="button" aria-expanded="false" style="--lvl:75%">After Effects<span class="pct">75</span><span class="bar"></span></button></li>
+          <li><button type="button" aria-expanded="false" style="--lvl:60%">Blender<span class="pct">60</span><span class="bar"></span></button></li>
+        </ul>
+
+        <p class="label reveal">Compétences</p>
+        <ul class="skills reveal">
+          <li>Logos</li><li>Affiches</li><li>Flyers</li><li>Motions designs</li><li>Brochures</li>
+          <li>Cartes de visites</li><li>Packagings</li><li>Photographies</li><li>Vidéos</li><li>Gestion de projets</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <p class="eyebrow reveal"><b>02</b> — projets <i></i></p>
+    <h2 class="display metal reveal" style="margin:0 0 3rem;font-size:clamp(1.8rem,5vw,3.4rem)">sélection</h2>
+    <div class="grid reveal">
+      <a class="tile" href="#"><img src="assets/img/projects/logo-happy-u.jpg" alt="" loading="lazy"><span class="num">07</span><span class="name">logos</span><span class="see"><span></span>Voir</span></a>
+      <a class="tile" href="#"><img src="assets/img/projects/spike-affiche.jpg" alt="" loading="lazy"><span class="num">08</span><span class="name">affiches</span><span class="see"><span></span>Voir</span></a>
+      <a class="tile" href="#"><img src="assets/img/projects/logo-deezer-u.jpg" alt="" loading="lazy"><span class="num">02</span><span class="name">motion designs</span><span class="see"><span></span>Voir</span></a>
+      <a class="tile" href="#"><img src="assets/img/covers/cover-visuels.jpg" alt="" loading="lazy"><span class="num">05</span><span class="name">visuels instagram</span><span class="see"><span></span>Voir</span></a>
+      <a class="tile" href="#"><img src="assets/img/projects/raffine/raffine-21.jpg" alt="" loading="lazy"><span class="num">03</span><span class="name">photographie</span><span class="see"><span></span>Voir</span></a>
+      <a class="tile" href="#"><img src="assets/img/projects/chikinpack/cp-corndog-jaune.jpg" alt="" loading="lazy"><span class="num">03</span><span class="name">projets prints</span><span class="see"><span></span>Voir</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 class="display metal reveal">prêt à donner vie à votre projet ?</h2>
+    <p class="reveal">Direction artistique, identité, affiches, motion… Discutons de votre prochain projet et donnons-lui une vraie présence.</p>
+    <a class="btn reveal" href="#contact">Travaillons ensemble</a>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="eyebrow reveal"><b>03</b> — contact <i></i></p>
+    <h2 class="display metal reveal">parlons-en</h2>
+    <div class="coord reveal">
+      <a href="mailto:Paulhivert1999@gmail.com">Paulhivert1999@gmail.com</a>
+      <a href="tel:+33679488076">06 79 48 80 76</a>
+    </div>
+    <div class="foot">
+      <span>© 2026 Paul Hivert</span>
+      <span>Saint-Nazaire — Nantes</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ?f=1..8 : essayer chaque typo d'affichage dans le contexte réel
+  // a..j : les géométriques arrondies de la planche de comparaison
+  const FONTS = {
+    a:['Comfortaa',300,'-.035em'], b:['Quicksand',300,'-.03em'], c:['Varela Round',400,'-.03em'],
+    d:['Nunito',200,'-.03em'],      e:['M PLUS Rounded 1c',300,'-.03em'], f:['Fredoka',300,'-.03em'],
+    i:['Outfit',200,'-.02em'],      j:['Unbounded',200,'-.04em']
+  };
+  const n = (new URLSearchParams(location.search).get('f') || '').toLowerCase();
+  if (FONTS[n]) {
+    const [fam, w, ls] = FONTS[n];
+    document.documentElement.style.setProperty('--f-display', '"' + fam + '"');
+    document.querySelectorAll('.display, .brand, .tile .name, .mobile-menu a').forEach(el => {
+      el.style.fontWeight = w; el.style.letterSpacing = ls;
+    });
+  }
+
+  // ?c=a..d : traitement de couleur de la typo d'affichage
+  const COLORS = {
+    a: 'linear-gradient(174deg,#ffffff 0%,#e3ecf5 16%,#a8bdd1 34%,#fbfdff 50%,#93aac1 66%,#dbe7f2 84%,#6f8499 100%)',
+    e: 'linear-gradient(174deg,#eaf4ff 0%,#a9ccff 30%,#6fa3ea 60%,#3f6fc0 100%)',
+    b: 'linear-gradient(174deg,#fdfdff 0%,#dde7ff 18%,#bed3f2 34%,#f7eeff 50%,#ffdfe9 62%,#d2e8ff 78%,#8fa6c4 100%)',
+    c: 'flat',
+    d: 'linear-gradient(176deg,#fbf3e6 2%,#e3cfae 26%,#b99a73 52%,#f3e6d2 68%,#c7a983 86%,#8f7452 100%)'
+  };
+  const c = (new URLSearchParams(location.search).get('c') || '').toLowerCase();
+  if (COLORS[c]) {
+    if (COLORS[c] === 'flat') {
+      document.querySelectorAll('.metal').forEach(el => el.classList.add('metal--flat'));
+    } else {
+      document.documentElement.style.setProperty('--metal', COLORS[c]);
+      if (c === 'd') document.documentElement.style.setProperty('--metal-glow', 'rgba(214,190,152,.14)');
+    }
+  }
+
+  // Header : fond au défilement
+  const hdr = document.getElementById('hdr');
+  addEventListener('scroll', () => hdr.classList.toggle('sticky', scrollY > 40), { passive: true });
+
+  // Menu mobile
+  const burger = document.querySelector('.burger'), mm = document.getElementById('mm');
+  const setMenu = open => {
+    mm.hidden = !open;
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('menu-open', open);
+  };
+  burger.addEventListener('click', () => setMenu(mm.hidden));
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  // Logiciels : chaque puce s'ouvre et se ferme indépendamment
+  document.querySelectorAll('.soft button').forEach(b => b.addEventListener('click', () => {
+    b.setAttribute('aria-expanded', String(b.getAttribute('aria-expanded') !== 'true'));
+  }));
+
+  // Apparitions au défilement
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '-10% 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.querySelectorAll('.hero .reveal').forEach(el => el.classList.add('in'));
+</script>
+</body>
+</html>

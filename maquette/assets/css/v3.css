@@ -1,0 +1,571 @@
+@font-face{
+  font-family:"Barconat";
+  src:url("../fonts/Barconat-Regular-Demo-fr.ttf") format("truetype");
+  font-weight:400;font-style:normal;font-display:swap}
+
+/* ===========================================================================
+   DA « papier » — crème grainé, serif à fort contraste, pastilles noires.
+   Les projets viennent de frostbird.fr : 4 catégories, 25 projets.
+   =========================================================================== */
+
+:root{
+  --paper:#f7f5f1;
+  --paper-2:#f1eee8;      /* fond des sections alternées */
+  --ink:#121110;
+  --soft:#6f6b66;
+  --line:rgba(18,17,16,.1);
+  --card:rgba(255,255,255,.72);
+  --f-display:"Instrument Serif",Georgia,serif;
+  /* variante de titrage : ?titres=serif dans l'URL rebascule sur le serif */
+  --f-ui:"Inter","Helvetica Neue",Arial,sans-serif;
+  /* la géométrique à bouts ronds : la voix de toute l'interface */
+  --f-rond:"Quicksand","Trebuchet MS",sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);
+  font-family:var(--f-ui);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;
+  background-image:var(--grain);background-size:200px;opacity:.035}
+
+.wrap{width:min(76rem,100% - 4.5rem);margin-inline:auto}
+.display{font-family:var(--f-display);font-weight:400;letter-spacing:-.02em;line-height:1}
+.mono{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.sep{height:1px;background:var(--line);border:0;margin:0}
+
+
+/* ---------- La typo ronde ----------
+   Quicksand : géométrique, terminaisons arrondies, « a » d'un seul étage —
+   le style des sous-titres qui défilent sur les vidéos. Elle prend toute
+   l'interface : navigation, boutons, étiquettes, chiffres. Les paragraphes
+   longs restent en Inter, plus sûr à lire en petit corps. */
+header nav a,.cta-top,.btn,.mobile-menu a,
+.mono,.eyebrow,.work h3 span,.tag,.chips li,
+.pane--tag b,.pane--tag small,.note,.note b,
+.car-meta,.car-count,.car-hint,.car-sub,
+.facts dt,.step .num,.foot-links,.lede{
+  font-family:var(--f-rond);font-weight:500;letter-spacing:0}
+.mono,.eyebrow,.car-meta,.car-count,.car-hint,.facts dt,.step .num{
+  font-weight:600;letter-spacing:.14em}
+.btn,.cta-top{font-weight:600}
+.pane--tag b,.note b{font-weight:700}
+.lede{font-weight:500;font-size:1.02rem}
+.mobile-menu a{font-weight:700;letter-spacing:-.01em}
+/* le « a » rond se tient mal serré : on lui rend un peu d'air */
+.pane--tag small,.note,.car-sub{letter-spacing:.005em}
+
+
+/* ---- Variante : les titres en Barconat ----
+   La démo n'a qu'un seul dessin : pas d'italique (le navigateur en fabrique
+   une penchée, qu'on refuse ici), et des titres en bas de casse, comme les
+   sous-titres de vidéo qui ont servi de référence. */
+html[data-titres="barconat"]{--f-display:"Barconat","Instrument Serif",Georgia,serif}
+
+html[data-titres="barconat"] .display,
+html[data-titres="barconat"] h1,
+html[data-titres="barconat"] h2,
+html[data-titres="barconat"] h3,
+html[data-titres="barconat"] .pn b,
+html[data-titres="barconat"] .mobile-menu a{
+  font-style:normal;text-transform:lowercase;
+  letter-spacing:-.012em;line-height:1.04}
+
+/* aucune oblique synthétique nulle part */
+html[data-titres="barconat"] em,
+html[data-titres="barconat"] .display em,
+html[data-titres="barconat"] .hero h1 em,
+html[data-titres="barconat"] .cta-band h2 em{font-style:normal}
+
+html[data-titres="barconat"] .hero h1{font-size:clamp(1.4rem,2.9vw,2.4rem)}
+html[data-titres="barconat"] .cta-band h2{font-size:clamp(2.2rem,5.4vw,3.8rem)}
+
+/* ---------- Navigation ---------- */
+header{position:sticky;top:0;z-index:50;padding-block:2rem;background:none}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.brand{font-size:1.15rem;letter-spacing:-.02em;font-weight:500}
+.brand sup{font-size:.5em;vertical-align:super;opacity:.5}
+header nav{display:none;gap:.2rem;padding:.3rem;border:1px solid var(--line);border-radius:999px;
+  background:rgba(255,255,255,.6);backdrop-filter:blur(8px)}
+header nav a{padding:.5rem .95rem;border-radius:999px;font-size:.8rem;color:var(--soft);transition:.25s}
+header nav a:hover,header nav a[aria-current="page"]{background:#fff;color:var(--ink);
+  box-shadow:0 1px 2px rgba(0,0,0,.05)}
+@media(min-width:1000px){header nav{display:flex}}
+.cta-top{display:inline-flex;align-items:center;gap:.5rem;background:var(--ink);color:#fff;
+  padding:.72rem 1.2rem;border-radius:999px;font-size:.8rem;transition:transform .25s}
+.cta-top:hover{transform:translateY(-1px)}
+.burger{display:flex;flex-direction:column;gap:4px;background:none;border:0;cursor:pointer;padding:.5rem}
+.burger i{display:block;width:20px;height:1.5px;background:var(--ink);transition:.3s}
+.burger[aria-expanded="true"] i:first-child{transform:translateY(2.75px) rotate(45deg)}
+.burger[aria-expanded="true"] i:last-child{transform:translateY(-2.75px) rotate(-45deg)}
+@media(min-width:1000px){.burger{display:none}}
+@media(max-width:620px){.cta-top{display:none}}
+.mobile-menu{position:fixed;inset:0;z-index:55;background:var(--paper);display:flex;
+  flex-direction:column;justify-content:center;gap:1rem;padding:6rem 2rem}
+.mobile-menu[hidden]{display:none}
+.mobile-menu a{font-family:var(--f-display);font-size:2.2rem}
+body.menu-open{overflow:hidden}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.5rem;border-radius:999px;
+  font-size:.85rem;transition:.25s}
+.btn--dark{background:var(--ink);color:#fff}
+.btn--dark:hover{transform:translateY(-1px)}
+.btn--light{background:#fff;border:1px solid var(--line)}
+.btn--light:hover{border-color:rgba(18,17,16,.28)}
+.btn .dot{display:grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:999px;
+  background:var(--ink);color:#fff;font-size:.6rem}
+.btn--dark .dot{background:rgba(255,255,255,.18)}
+
+/* ---------- Hero d'accueil ---------- */
+.hero{position:relative;padding-top:clamp(1rem,3vh,2.6rem);text-align:center}
+.hero h1{margin:0;font-size:clamp(2.5rem,6.4vw,4.8rem);line-height:1.02}
+
+/* Le titre éclaté : chaque ligne est une rangée flex en space-between, donc
+   deux mots se collent aux deux bords de la mesure et c'est la ligne qui
+   fabrique le vide au milieu — pas une espace typographique. Une ligne à un
+   seul mot reste à gauche, sauf .ln--fin qui va à droite. */
+/* Relevé sur l'image de référence : le bloc de texte occupe 72 % de la
+   largeur (marges gauche et droite comparables), le corps vaut 7 % de cette
+   largeur et l'interligne 1,9 — un blanc très généreux entre les lignes.
+   Chaque ligne est une rangée en space-between : les mots se plaquent aux
+   deux bords et c'est la ligne qui fabrique l'écart, pas une espace. */
+/* Sélecteur alourdi à dessein : .hero h1 (0,1,1) et la variante barconat
+   (0,2,1) imposent toutes deux line-height:1.04 et écrasaient le 1,9. */
+/* Sélecteur alourdi à dessein : .hero h1 (0,1,1) et la variante barconat
+   (0,2,1) imposent toutes deux line-height:1.04 et écrasaient celui-ci. */
+html .hero h1.titre-eclate{line-height:1.45}
+
+/* Le titre est POSÉ SUR LA PHOTO, dans sa bande haute. C'est ce qui règle le
+   problème du vide central : l'écart entre les deux mots d'une ligne n'est
+   plus du blanc perdu, c'est la tête qui l'occupe. Les mots tombent sur le
+   mur, de part et d'autre du visage.
+
+   Largeur calée un peu en deçà de la photo (34rem contre 36rem) pour que les
+   mots restent dans le cadre plutôt que de déborder sur le crème. */
+/* Le titre revient AU-DESSUS de la photo, dans le flux, en tête de scène.
+   Sa largeur est calée sur celle de la photo (36rem) : les deux mots d'une
+   ligne tombent donc pile sur les bords du cadre, ce qui attache le titre à
+   l'image sans se poser dessus. */
+.stage > .titre-eclate{width:min(36rem,80%);margin:0 0 clamp(1.6rem,4vh,3.2rem)}
+.titre-eclate{display:flex;flex-direction:column;text-align:left}
+.titre-eclate .ln{display:flex;justify-content:space-between;gap:1ch}
+/* nowrap : sans ça un groupe se coupe en deux et les lignes s'entremêlent —
+   « une / marque » à gauche face à « se / voit » à droite ne se lit plus. */
+.titre-eclate i{font-style:normal;white-space:nowrap}
+
+/* Les mots sont courts : les deux tiennent côte à côte même sur téléphone,
+   donc l'écartement de la référence est conservé partout. */
+@media(max-width:620px){.titre-eclate{width:100%}}
+.lede{margin:2.4rem auto 0;max-width:36rem;font-size:.95rem;line-height:1.8;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;margin-top:1.25rem;position:relative;z-index:6}
+.seal{position:absolute;right:2%;top:10%;width:7.5rem;height:7.5rem;display:none}
+@media(min-width:1180px){.seal{display:block}}
+/* Le sceau tourne à nouveau, lentement. Le texte reste découpé en deux arcs :
+   c'est ce qui l'empêche d'avoir la moitié basse à l'envers, et au repos il se
+   lit d'un trait. */
+.seal svg{width:100%;height:100%;animation:spin 28s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.seal svg{animation:none}}
+.seal span{position:absolute;inset:0;display:grid;place-items:center;font-size:1rem}
+
+.stage{position:relative;margin-top:clamp(.8rem,3vh,2rem);
+  display:flex;flex-direction:column;align-items:center}
+/* l'anneau est tenu dans une boîte centrée : sans ça les plaques s'étalent
+   sur toute la largeur au lieu de serrer la tête */
+/* L'orbite n'est plus étirée sur toute la scène : elle a sa propre hauteur,
+   celle de la photo (largeur × 0,911), et vient se placer sous le titre. */
+.orbit{position:relative;width:min(72rem,100%);height:33rem}
+
+/* la photo, avec son mur : un bloc photographique posé au centre, que les
+   étiquettes viennent mordre pour casser le rectangle. */
+.portrait{position:absolute;left:50%;bottom:0;translate:-50% 0;width:min(36rem,80%);
+  border-radius:1.2rem;overflow:hidden;
+  box-shadow:0 36px 60px -32px rgba(18,17,16,.4),0 4px 12px rgba(18,17,16,.07)}
+.portrait img{width:100%;display:block;filter:grayscale(1) contrast(1.06)}
+
+/* ---- les plaques : des cartes posées à plat ----
+   Plus de perspective, de rotation ni de verre. Chaque plaque est un simple
+   rectangle blanc à coins arrondis, placé par son centre en (--x, --y).
+   Comme il n'y a plus de clip-path, l'ombre repasse par box-shadow (bien
+   moins coûteux que drop-shadow) et la profondeur se joue au z-index. */
+.pane{position:absolute;left:50%;top:50%;--x:0rem;--y:0rem;
+  transform:translate(-50%,-50%) translate(var(--x),var(--y));
+  border-radius:1rem;
+  background:#fff;
+  border:1px solid rgba(18,17,16,.06);
+  box-shadow:0 1px 2px rgba(18,17,16,.04),0 14px 30px -18px rgba(18,17,16,.3);
+  transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+.pane:hover{
+  transform:translate(-50%,-50%) translate(var(--x),var(--y)) translateY(-5px);
+  box-shadow:0 1px 2px rgba(18,17,16,.04),0 22px 42px -20px rgba(18,17,16,.36)}
+
+/* plaque-logo : plus petite et carrée, elle montre une marque au lieu d'un
+   domaine. Les logos clairs du dossier (Climatek, Le Charles, Chikin Bang)
+   sont écartés : ils disparaîtraient sur le blanc. */
+.pane--logo{width:8.5rem;padding:1.1rem .9rem 1.3rem;
+  display:flex;flex-direction:column;align-items:center;gap:.6rem;text-align:center}
+.pane--logo img{width:100%;height:2.4rem;object-fit:contain}
+.pane--logo small{font-size:.6rem;line-height:1.3;letter-spacing:.01em;
+  color:var(--soft)}
+
+.pane--tag{width:15.5rem;padding:1.5rem 1.1rem 1.7rem;
+  display:flex;gap:.75rem;align-items:center}
+.pane--tag .ico{flex:0 0 auto;width:2rem;height:2rem;border-radius:.62rem;display:grid;
+  place-items:center;font-size:.62rem;color:#fff;
+  box-shadow:0 4px 9px -4px rgba(18,17,16,.3)}
+.pane--tag .txt{min-width:0}
+.pane--tag b{display:block;font-weight:500;font-size:.92rem;letter-spacing:-.01em;
+  color:var(--ink)}
+.pane--tag small{display:block;margin-top:.15rem;font-size:.68rem;line-height:1.35;
+  color:var(--soft)}
+/* PLAQUES MISES DE CÔTÉ — retirer cette seule règle les fait revenir ; tous
+   leurs placements sont conservés ci-dessous. Elle doit rester APRÈS
+   .pane--tag et .pane--logo, qui posent display:flex à spécificité égale. */
+.pane{display:none}
+
+/* LA COMPOSITION — deux colonnes de trois, plus une base.
+   À gauche comme à droite, trois plaques descendent en s'écartant du centre,
+   et la colonne de droite est décalée d'une demi-hauteur sur celle de gauche :
+   l'œil suit deux lignes au lieu de sauter de plaque en plaque.
+
+   Sans perspective, --x vaut exactement ce qu'il dit : plus de facteur
+   d'agrandissement à compenser. Le bord de la photo est à 18rem du centre,
+   donc toute plaque posée au-delà déborde sur le crème.
+
+   Le z-index remplace la profondeur : les plaques basses passent devant. */
+.p-t1{--x:-17rem;  --y:-4rem;   z-index:3}
+.p-l2{--x:19.5rem; --y:-3rem;   z-index:2}
+.p-l1{--x:-20rem;  --y:3rem;    z-index:5}
+.p-t4{--x:18rem;   --y:3.5rem;  z-index:4}
+.p-t3{--x:17.5rem; --y:9.5rem;  z-index:6}
+.p-t2{--x:-17rem;  --y:9.6rem;  z-index:7}
+.p-t5{--x:-1rem;   --y:12.5rem; z-index:8}
+
+/* ---- bande clients ----------------------------------------------------
+   Onze des logos du dossier sont blancs (luminance médiane mesurée au-dessus
+   de 215) : sur le crème ils seraient invisibles. D'où le fond encre, qui
+   fait en plus une respiration sombre entre le héros et les projets.
+
+   Le défilement sans couture tient à deux suites identiques : la piste fait
+   exactement deux fois la largeur d'une suite, donc à -50 % la seconde est
+   pile là où était la première, et la boucle est invisible. Le fondu sur les
+   bords vient d'un masque, pour que les logos n'apparaissent pas d'un coup. */
+/* Détachée du héros : des marges l'écartent du blanc crème au-dessus comme
+   en dessous, plus généreusement en haut pour qu'elle descende un peu. */
+.bande-clients{background:var(--ink);padding-block:2.6rem;overflow:hidden;
+  margin-block:clamp(4rem,9vh,7.5rem) clamp(2.5rem,5vh,4.5rem)}
+.bc-titre{margin:0 0 1.6rem;text-align:center;color:rgba(255,255,255,.45)}
+.bc-piste{display:flex;width:max-content;animation:bc-defile 42s linear infinite;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.bc-suite{display:flex;align-items:center;flex:0 0 auto;
+  gap:clamp(2.4rem,5vw,4.5rem);padding-right:clamp(2.4rem,5vw,4.5rem)}
+/* Les logos vont de 230x331 à 1544x190 : à hauteur égale, les plus larges
+   écrasent tout le reste. Le plafond de largeur remet chaque marque à une
+   présence comparable, le contain évite toute déformation. */
+.bc-suite img{height:clamp(1.5rem,2.4vw,2.2rem);width:auto;display:block;
+  max-width:clamp(5.5rem,10vw,8.5rem);object-fit:contain;
+  opacity:.68;transition:opacity .3s}
+.bc-suite img:hover{opacity:1}
+@keyframes bc-defile{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  .bc-piste{animation:none;justify-content:center;flex-wrap:wrap;gap:2rem;width:100%}
+  .bc-suite:last-child{display:none}
+  .bc-suite{flex-wrap:wrap;justify-content:center;row-gap:2rem}
+}
+
+/* ---- les quatre métiers ----
+   La page d'accueil ne menait nulle part vers les pages de catégorie : ce
+   bloc comble ce trou. Mêmes cartes blanches à plat que le héros, pour que
+   les deux se répondent. */
+.metiers{display:grid;grid-template-columns:1fr;gap:1.1rem;margin-top:2.6rem}
+@media(min-width:640px){.metiers{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.metiers{grid-template-columns:repeat(4,1fr)}}
+.metier{display:flex;flex-direction:column;gap:.55rem;padding:1.5rem 1.4rem 1.3rem;
+  border-radius:1rem;background:#fff;border:1px solid rgba(18,17,16,.06);
+  box-shadow:0 1px 2px rgba(18,17,16,.04),0 14px 30px -20px rgba(18,17,16,.28);
+  transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+.metier:hover{transform:translateY(-5px);
+  box-shadow:0 1px 2px rgba(18,17,16,.04),0 22px 42px -22px rgba(18,17,16,.34)}
+.metier-mark{width:2rem;height:2rem;border-radius:.62rem;display:grid;place-items:center;
+  font-size:.62rem;color:#fff;box-shadow:0 4px 9px -4px rgba(18,17,16,.3)}
+.metier h3{margin:.3rem 0 0;font-family:var(--f-display);font-weight:400;font-size:1.2rem}
+.metier p{margin:0;font-size:.8rem;line-height:1.6;color:var(--soft);flex:1}
+.metier-n{display:flex;align-items:center;gap:.4rem;margin-top:.5rem;color:var(--soft)}
+.metier-n i{font-style:normal;transition:transform .3s}
+.metier:hover .metier-n i{transform:translateX(4px)}
+
+.note{position:absolute;z-index:4;font-size:.74rem;line-height:1.6;color:var(--soft);max-width:10.5rem}
+.note b{display:block;color:var(--ink);font-weight:500}
+.note .rule{display:block;width:1.6rem;height:1px;background:rgba(18,17,16,.3);margin-bottom:.6rem}
+.note .ast{display:block;font-size:.95rem;color:var(--ink);margin-bottom:.5rem}
+.note--l{left:0;bottom:-3.5rem}
+.note--r{right:0;bottom:-3.5rem;text-align:right}
+.note--r .rule{margin-left:auto}
+
+.stack{display:flex;align-items:center;margin-top:.8rem}
+.stack i{display:block;width:1.5rem;height:1.5rem;border-radius:999px;border:2px solid #fff;
+  margin-left:-.4rem;background-color:#fff;background-size:68%;background-position:center;
+  background-repeat:no-repeat;box-shadow:0 2px 5px rgba(18,17,16,.18)}
+.stack i:first-child{margin-left:0}
+.stack .more{display:grid;place-items:center;background:var(--ink);color:#fff;font-size:.6rem;
+  font-style:normal}
+
+@media(max-width:1000px){
+  .pane--tag{width:12.5rem;padding:1.2rem .9rem 1.4rem}
+  /* mêmes deux colonnes, resserrées */
+  .pane--logo{width:7rem;padding:.9rem .75rem 1.1rem}
+  .pane--logo img{height:2rem}
+  .p-t1{--x:-13.5rem;--y:-4rem}
+  .p-l2{--x:15.5rem; --y:-3rem}
+  .p-l1{--x:-16rem;  --y:3rem}
+  .p-t4{--x:14.5rem; --y:3.5rem}
+  .p-t3{--x:14rem;   --y:9.5rem}
+  .p-t2{--x:-13.5rem;--y:9.6rem}
+  .p-t5{--x:-.8rem;  --y:12.5rem}
+}
+@media(max-width:760px){
+  /* la scène se cale sur la hauteur de la photo, sinon un vide se forme
+     au-dessus de la tête et la photo part sous la ligne de flottaison */
+  /* La scène épouse la hauteur de la photo (largeur pleine × 0,911) : si elle
+     est plus haute, la photo se cale en bas et le titre tombe dans le vide
+     au-dessus d'elle au lieu de se poser dessus. */
+  .stage{margin-top:1rem}
+  .orbit{height:17.5rem}
+  .portrait{width:100%}
+  /* Le titre occupe la bande haute de la photo ; il ne reste qu'environ
+     160px pour les plaques. Avec leur description elles font 90 à 100px
+     chacune : deux suffisaient à déborder. Sur téléphone on ne garde donc
+     que l'étiquette, et les trois tiennent. */
+  .pane--tag{width:10rem;padding:.6rem .7rem}
+  .pane--tag b{font-size:.78rem;white-space:nowrap}
+  .pane--tag small{display:none}
+  /* à 375 px l'anneau complet se chevauche : une seule étiquette, posée
+     bas à gauche sur le torse */
+  .p-t3,.p-t5,.p-l1,.p-l2{display:none}
+  /* Trois plaques seulement : une qui mord le coin haut gauche, une le bord
+     droit, une posée bas sur le torse. */
+  .p-t2{--x:-6.5rem;--y:.8rem}
+  .p-t4{--x:6.5rem; --y:4.2rem}
+  .p-t1{--x:-5rem;  --y:7rem}
+  .note{display:none}
+}
+
+/* ---------- Sections ---------- */
+section{padding-block:clamp(6rem,14vh,11rem)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:3rem;
+  padding-bottom:2.2rem;border-bottom:1px solid var(--line);margin-bottom:4rem}
+.section-head h2{margin:0;font-size:clamp(1.8rem,4.4vw,3.2rem)}
+.section-head p{margin:0;max-width:24rem;font-size:.85rem;line-height:1.6;color:var(--soft)}
+
+/* ---------- Grille de projets ---------- */
+.works{display:grid;grid-template-columns:1fr;gap:2.8rem 1.8rem}
+@media(min-width:620px){.works{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.works{grid-template-columns:repeat(3,1fr)}}
+.work{display:block;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.work:hover{transform:translateY(-6px)}
+.work .visual{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:1rem;
+  background:var(--paper-2);display:grid;place-items:center;
+  box-shadow:0 1px 2px rgba(18,17,16,.05),0 18px 34px -24px rgba(18,17,16,.45)}
+/* l'aplat de marque, posé derrière le logo */
+.work .aplat{position:absolute;inset:0}
+/* la page photographie sert la photo elle-même, pleine carte */
+.work .visual img.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.work:hover .visual img.shot{transform:scale(1.05)}
+/* Même plafond de hauteur que sur le carrousel : à largeur égale, un logo en
+   hauteur occupe sinon le double de place qu'un logotype allongé. */
+.work .visual .logo{position:relative;z-index:1;width:44%;max-height:40%;object-fit:contain;
+  filter:drop-shadow(0 8px 20px rgba(0,0,0,.28));
+  transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.work:hover .visual .logo{transform:scale(1.06)}
+/* Le pied de carte : numéro, titre, date, séparés du visuel par un filet.
+   C'est ce qui donne le rythme éditorial plutôt qu'une simple légende. */
+.work-bas{display:flex;align-items:baseline;gap:.75rem;
+  margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--line)}
+.work-n{flex:0 0 auto;color:var(--soft)}
+.work-txt{flex:1;min-width:0}
+.work-date{flex:0 0 auto;color:var(--soft);white-space:nowrap}
+.work h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:1.15rem;
+  letter-spacing:-.01em;line-height:1.25}
+.work p{margin:.32rem 0 0;font-size:.78rem;line-height:1.55;color:var(--soft)}
+
+/* Pleine largeur, et qui déborde : la scène prend tout l'écran, les flèches
+   passent en absolu par-dessus plutôt que de lui voler de la place, et les
+   diapos des extrémités sortent du cadre : html a overflow-x:clip, donc
+   elles sont rognées sans élargir la page. */
+.carousel{position:relative;margin-top:2rem;padding-block:3rem 0;
+  /* Le débordement est rogné ICI, pas à la racine : overflow-x sur html ou
+     body élargit la page (barre de défilement latérale) ou, en clip, casse
+     l'en-tête collant. Sur le carrousel, qui fait déjà la largeur de l'écran,
+     clip coupe les diapos pile au bord. overflow-y reste visible, donc les
+     reflets et les ombres passent toujours. */
+  overflow-x:clip}
+.car-stage{position:relative;width:100%;height:clamp(25rem,46vw,44rem);
+  perspective:1500px;perspective-origin:50% 42%;transform-style:preserve-3d;
+  touch-action:pan-y;cursor:grab}
+.car-stage.tire{cursor:grabbing}
+/* l'anneau entier s'incline avec la souris */
+.car-ring{position:absolute;inset:0;transform-style:preserve-3d;
+  transform:rotateY(var(--mx,0deg)) rotateX(var(--my,0deg))}
+
+.slide{position:absolute;top:46%;left:50%;width:clamp(14rem,24vw,24rem);
+  transform-style:preserve-3d;
+  transform:translate(-50%,-50%) translate3d(var(--x,0),var(--y,0),var(--z,0))
+            rotateY(var(--r,0deg)) scale(var(--s,1));
+  opacity:var(--o,1);
+  /* Les visuels projet sont de toutes les couleurs ; alignés sur l'anneau, ils
+     faisaient tache dans le crème du site. Ils sont donc désaturés, et seule la
+     diapositive au centre retrouve sa couleur : l'œil n'a plus qu'un endroit où
+     se poser. --g est posé par le script, selon la distance au centre.
+     Le filtre porte sur la diapositive entière, pas sur l'image : il attrape
+     aussi les fonds en dégradé des projets qui n'ont qu'un logo. */
+  filter:grayscale(var(--g,1)) contrast(1.03) blur(var(--b,0px));
+  -webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+.slide .visual{position:relative;display:grid;place-items:center;aspect-ratio:3/4;overflow:hidden;
+  border-radius:1rem;background:var(--paper-2);
+  box-shadow:0 30px 55px -28px rgba(18,17,16,.5),0 4px 10px rgba(18,17,16,.08)}
+.slide .visual img.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* l'aplat de fond des cartes logo */
+.slide .aplat{position:absolute;inset:0}
+/* La largeur seule ne suffit pas : un logo en hauteur (Spike fait 230x331)
+   occupait la moitié de la carte, là où un logotype allongé n'en prenait
+   qu'un bandeau. Le plafond de hauteur remet tout le monde à une présence
+   comparable, quelle que soit la forme. */
+.slide .visual .logo{position:relative;z-index:1;width:46%;max-height:36%;
+  object-fit:contain;margin:auto;
+  filter:drop-shadow(0 8px 20px rgba(0,0,0,.3))}
+/* le reflet : la même image retournée, estompée vers le bas */
+.slide .reflet{position:absolute;top:100%;left:0;right:0;display:grid;place-items:center;
+  aspect-ratio:3/4;overflow:hidden;border-radius:1rem;margin-top:.45rem;
+  transform:scaleY(-1);opacity:.15;pointer-events:none;
+  /* une bande courte seulement. Le masque vit dans le repère de l'élément, et
+     scaleY(-1) le retourne : c'est donc le bas du dégradé qui se retrouve
+     collé sous la diapositive. */
+  -webkit-mask-image:linear-gradient(to bottom,transparent 72%,rgba(0,0,0,.4) 88%,#000 100%);
+  mask-image:linear-gradient(to bottom,transparent 72%,rgba(0,0,0,.4) 88%,#000 100%)}
+.slide .reflet img.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .reflet .logo{position:relative;z-index:1;width:46%;max-height:36%;object-fit:contain;margin:auto}
+/* Toutes les cartes sont cliquables : celle du centre ouvre le projet. */
+.slide{cursor:pointer}
+
+.car-arrow{position:absolute;top:44%;z-index:200;
+  width:2.9rem;height:2.9rem;border-radius:999px;cursor:pointer;
+  background:#fff;border:1px solid var(--line);color:var(--ink);font-size:1.3rem;
+  line-height:1;display:grid;place-items:center;transition:.25s;z-index:6}
+.car-prev{left:clamp(.8rem,3vw,3.5rem)}
+.car-next{right:clamp(.8rem,3vw,3.5rem)}
+.car-arrow:hover{background:var(--ink);color:#fff;border-color:var(--ink);transform:scale(1.08)}
+@media(max-width:760px){.car-arrow{display:none}}
+
+.car-info{margin-top:1.5rem;text-align:center}
+.car-meta{margin:0}
+.car-titre{margin:.4rem 0 0;font-size:clamp(1.8rem,4.6vw,3.2rem)}
+.car-sub{margin:.6rem auto 0;max-width:34rem;font-size:.88rem;line-height:1.6;color:var(--soft)}
+/* le texte se renouvelle en fondu montant à chaque changement de projet */
+.car-meta,.car-titre,.car-sub{transition:opacity .3s,transform .45s cubic-bezier(.16,1,.3,1)}
+.car-info.change .car-meta,.car-info.change .car-titre,.car-info.change .car-sub{
+  opacity:0;transform:translateY(10px)}
+.car-lien{margin-top:1.4rem}
+.car-foot{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:2rem}
+.car-bar{display:block;width:min(22rem,42vw);height:3px;background:var(--line);
+  border-radius:3px;overflow:hidden}
+.car-bar i{display:block;height:100%;width:4%;border-radius:3px;
+  background:linear-gradient(90deg,#7c5cff,#f0893a,#2f6fd0,#1fa97a);
+  background-size:300% 100%;
+  transition:width .55s cubic-bezier(.16,1,.3,1)}
+@media(max-width:620px){.car-hint{display:none}}
+@media(prefers-reduced-motion:reduce){.slide{--y:0!important}}
+
+/* ---------- À propos ---------- */
+
+/* ---------- Bandeau de contact ---------- */
+.cta-band{text-align:center}
+.cta-band h2{margin:0 auto;max-width:18ch;font-size:clamp(2rem,5.5vw,4rem)}
+.cta-band h2 em{font-style:italic}
+.cta-band p{margin:1.4rem auto 2rem;max-width:30rem;font-size:.9rem;line-height:1.65;color:var(--soft)}
+
+footer{padding-block:3rem 2.5rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center}
+footer a:hover{color:var(--soft)}
+.foot-links{display:flex;gap:1.5rem;font-size:.8rem}
+
+/* ---------- Page catégorie et fiche projet ---------- */
+.page-head{padding-top:clamp(2rem,7vh,4.5rem);padding-bottom:clamp(3rem,9vh,6rem)}
+.page-head h1{margin:.8rem 0 0;font-size:clamp(2.4rem,7vw,5rem)}
+.page-head .sub{margin:1.2rem 0 0;max-width:38rem;font-size:1rem;line-height:1.65;color:var(--soft)}
+.back{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--soft)}
+.back:hover{color:var(--ink)}
+
+.project-top{display:grid;grid-template-columns:1fr;gap:2.5rem}
+@media(min-width:960px){.project-top{grid-template-columns:1.15fr .85fr;gap:4rem}}
+.project-top .desc p{margin:0 0 1.1rem;font-size:.95rem;line-height:1.8;color:var(--soft)}
+.facts{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.5rem;font-size:.85rem}
+.facts dt{color:var(--soft);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding-top:.15rem}
+.facts dd{margin:0}
+.visite{margin-top:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.6rem 0 0;padding:0;list-style:none}
+.chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem .85rem;font-size:.72rem}
+
+.steps{display:grid;grid-template-columns:1fr;gap:2.4rem;margin-top:1rem}
+@media(min-width:720px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{border-top:1px solid var(--line);padding-top:1rem}
+.step .num{font-size:.68rem;letter-spacing:.14em;color:var(--soft)}
+.step h3{margin:.5rem 0 .4rem;font-family:var(--f-display);font-weight:400;font-size:1.25rem}
+.step p{margin:0;font-size:.82rem;line-height:1.6;color:var(--soft)}
+
+.gallery{columns:1;column-gap:2rem}
+@media(min-width:680px){.gallery{columns:2}}
+@media(min-width:1080px){.gallery{columns:3}}
+.gallery figure{margin:0 0 2rem;break-inside:avoid}
+/* Un seul visuel : la disposition en colonnes ne remplirait que la première
+   et laisserait les deux tiers de la page vides. */
+.gallery--solo{columns:1}
+/* Le clip des coulisses : même cadre que les images, mais il se lit sur place
+   plutôt que de s'ouvrir dans la visionneuse, qui ne sait montrer que des
+   images. La légende dit ce qu'on regarde — sans elle on prend la vidéo pour
+   une photo ratée. */
+.gallery .clip video{display:block;width:100%;border-radius:1rem;background:var(--paper-2)}
+.gallery .clip figcaption{margin-top:.6rem;font-size:.72rem;letter-spacing:.02em;
+  color:var(--soft)}
+.gallery button{display:block;width:100%;padding:0;border:0;background:var(--paper-2);cursor:zoom-in;
+  border-radius:.9rem;overflow:hidden}
+.gallery img{width:100%;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.gallery button:hover img{transform:scale(1.03)}
+
+.pn{display:flex;justify-content:space-between;gap:1.5rem;border-top:1px solid var(--line);
+  padding-top:1.6rem;margin-top:3rem}
+.pn a{max-width:46%}
+.pn .mono{display:block;margin-bottom:.3rem}
+.pn b{font-family:var(--f-display);font-weight:400;font-size:1.1rem}
+.pn .next{text-align:right}
+
+/* ---------- Visionneuse ---------- */
+.lightbox{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:1.5rem;
+  background:rgba(247,245,241,.96);backdrop-filter:blur(8px);animation:fade .2s both}
+.lightbox img{max-width:min(100%,92vw);max-height:88vh;width:auto;border-radius:.6rem;
+  box-shadow:0 40px 80px -30px rgba(18,17,16,.5)}
+.lightbox button{position:absolute;background:#fff;border:1px solid var(--line);border-radius:999px;
+  width:2.8rem;height:2.8rem;cursor:pointer;font-size:1.1rem;transition:.2s}
+.lightbox button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lb-close{top:1.4rem;right:1.4rem}
+.lb-prev{left:1.2rem;top:50%;transform:translateY(-50%)}
+.lb-next{right:1.2rem;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);font-size:.7rem;
+  letter-spacing:.2em;color:var(--soft)}
+body.lb-open{overflow:hidden}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* ---------- Apparitions ---------- */
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(18px);
+    transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+}
+
+/* le parallaxe suit la souris ; coupé si l'utilisateur limite les animations */
+@media(prefers-reduced-motion:reduce){.pane{transition:none}}

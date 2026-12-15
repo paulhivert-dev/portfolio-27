@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Couleurs de la typo — piste 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&family=Jost:wght@200;300&display=swap" rel="stylesheet">
+<style>
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box}
+html{background:#070a0c}
+body{margin:0;padding:2.2rem 2rem 4rem;font-family:Jost,sans-serif;font-weight:300;
+  background:radial-gradient(120% 90% at 62% 14%,#27323b 0%,#19222a 34%,#0f151a 62%,#080b0e 100%)}
+body::after{content:"";position:fixed;inset:0;background-image:var(--grain);background-size:200px;opacity:.14;pointer-events:none}
+h2{margin:0 0 1.8rem;font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:#9fb0bd;font-weight:400}
+.row{margin:0 0 2.2rem}
+.lab{margin:0 0 .3rem;font-size:.56rem;letter-spacing:.26em;text-transform:uppercase;color:#7d8c99}
+.t{margin:0;font-family:Comfortaa;font-weight:300;letter-spacing:-.045em;font-size:clamp(2rem,6.6vw,4rem);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.a{background-image:linear-gradient(174deg,#fff 0%,#e3ecf5 16%,#a8bdd1 34%,#fbfdff 50%,#93aac1 66%,#dbe7f2 84%,#6f8499 100%);
+   filter:drop-shadow(0 2px 18px rgba(0,0,0,.5)) drop-shadow(0 0 34px rgba(170,200,230,.16))}
+.b{background-image:linear-gradient(174deg,#fdfdff 0%,#dbe6ff 17%,#b9cdf5 33%,#f4ecff 49%,#ffdfe9 61%,#cfe6ff 78%,#8fa6c4 100%);
+   filter:drop-shadow(0 2px 18px rgba(0,0,0,.5)) drop-shadow(0 0 40px rgba(180,190,255,.2))}
+.c{background-image:none;color:#eef3f8;filter:drop-shadow(0 2px 16px rgba(0,0,0,.45))}
+.d{background-image:linear-gradient(180deg,#ffffff 0%,#c7d6e4 55%,#8ea3b7 100%);
+   filter:drop-shadow(0 2px 16px rgba(0,0,0,.45))}
+.e{background-image:linear-gradient(174deg,#eaf4ff 0%,#a9ccff 30%,#6fa3ea 60%,#3f6fc0 100%);
+   filter:drop-shadow(0 0 38px rgba(90,150,230,.28))}
+.f{background-image:linear-gradient(174deg,#6f8499 0%,#dbe7f2 18%,#93aac1 36%,#fbfdff 54%,#a8bdd1 72%,#ffffff 100%);
+   filter:drop-shadow(0 2px 18px rgba(0,0,0,.5)) drop-shadow(0 0 34px rgba(170,200,230,.16))}
+</style></head><body>
+<h2>Traitements de couleur du titre — même typo, même fond</h2>
+<div class="row"><p class="lab">A — chrome froid (actuel sur la branche)</p><p class="t a">paul hivert</p></div>
+<div class="row"><p class="lab">B — chrome irisé (bleu · lilas · rosé)</p><p class="t b">paul hivert</p></div>
+<div class="row"><p class="lab">C — blanc froid mat, sans dégradé</p><p class="t c">paul hivert</p></div>
+<div class="row"><p class="lab">D — dégradé doux blanc vers bleu brume</p><p class="t d">paul hivert</p></div>
+<div class="row"><p class="lab">E — bleu électrique froid</p><p class="t e">paul hivert</p></div>
+<div class="row"><p class="lab">F — chrome inversé (sombre en haut, lumineux en bas)</p><p class="t f">paul hivert</p></div>
+</body></html>

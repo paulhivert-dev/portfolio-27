@@ -1,0 +1,1814 @@
+{
+ "home_cats": [
+  {
+   "slug": "logos",
+   "cover": "/projects/logo-happy-u.jpg",
+   "num": "07",
+   "label": "logos"
+  },
+  {
+   "slug": "affiches",
+   "cover": "/projects/spike-affiche.jpg",
+   "num": "08",
+   "label": "affiches"
+  },
+  {
+   "slug": "motion-designs",
+   "cover": "/projects/logo-deezer-u.jpg",
+   "num": "02",
+   "label": "motion designs"
+  },
+  {
+   "slug": "visuels-instagram",
+   "cover": "/covers/cover-visuels.jpg",
+   "num": "05",
+   "label": "visuels instagram"
+  },
+  {
+   "slug": "photographie",
+   "cover": "/projects/raffine/raffine-21.jpg",
+   "num": "03",
+   "label": "photographie"
+  },
+  {
+   "slug": "autres-projets",
+   "cover": "/projects/chikinpack/cp-corndog-jaune.jpg",
+   "num": "03",
+   "label": "projets prints"
+  }
+ ],
+ "cats": {
+  "affiches": {
+   "slug": "affiches",
+   "title": "affiches",
+   "num": "08",
+   "kicker": "Direction artistique",
+   "projects": [
+    {
+     "slug": "spike",
+     "cover": "/projects/spike-affiche.jpg",
+     "tag": "Affiche",
+     "title": "Spike",
+     "desc": "Le support de communication principal du projet Spike : une chaussure se noyant dans l’eau, rappelant le plastique utilisé pour sa fabrication. Le but est de ressentir une forme de culpabilité — les dernières bulles d’air comme dernier souffle, une chute dans des eaux sombres, et de l’eau sur toute l’affiche comme si, pour la lire, il fallait être en apnée."
+    },
+    {
+     "slug": "gomu-californian",
+     "cover": "/projects/californian/cal-jalapeno-1.jpg",
+     "tag": "Affiche",
+     "title": "Gomu Californian",
+     "desc": "La gamme Californian est un menu de burgers inspirés de ce qu’on retrouve aux États-Unis. Des produits simples, économiques mais terriblement efficaces en bouche, mis en valeur avec un style rétro et américain."
+    },
+    {
+     "slug": "gomu-le-mans",
+     "cover": "/projects/p17.jpg",
+     "tag": "Affiche",
+     "title": "Gomu × Le Mans",
+     "desc": "Un support de communication pour GOMU au moment des 24h du Mans. On y retrouve le côté asiatique de la marque, le menu promu lors de la campagne ainsi qu’une voiture rappelant les 24h du Mans et l’univers Tokyo Drift."
+    },
+    {
+     "slug": "gomu-waffle",
+     "cover": "/projects/gomu-waffle.jpg",
+     "tag": "Affiche",
+     "title": "Gomu Waffle",
+     "desc": "Cette affiche promeut la nouvelle Bubble Waffle GOMU. Un produit d’été, d’où ces couleurs plutôt vives et cet environnement frais."
+    },
+    {
+     "slug": "korean-gomu",
+     "cover": "/projects/p19.jpg",
+     "tag": "Affiche",
+     "title": "Korean Gomu",
+     "desc": "Campagne de communication GOMU portée sur la culture coréenne, déclinée en deux ambiances autour des trois produits phares."
+    },
+    {
+     "slug": "gomu-jalapeno",
+     "cover": "/projects/p21.jpg",
+     "tag": "Affiche",
+     "title": "Gomu Jalapeño",
+     "desc": "Cette affiche présente les produits et offres d’une nouvelle campagne des restaurants GOMU, à travers de nouveaux parfums, de nouvelles saveurs et une identité nouvelle."
+    },
+    {
+     "slug": "le-jour-de-la-nuit",
+     "cover": "/projects/jour-de-la-nuit.jpg",
+     "tag": "Affiche",
+     "title": "Le Jour de la Nuit",
+     "desc": "Le Jour de la Nuit est un festival combattant les pollutions lumineuses. Pour cette affiche, un chat dans un univers nocturne — symbole de la nature pouvant regarder et profiter pleinement du ciel et des étoiles, sans aucune pollution lumineuse."
+    },
+    {
+     "slug": "chikin-bang",
+     "cover": "/projects/chikin/chikin-korean-burgers.jpg",
+     "tag": "Affiche",
+     "title": "Chikin Bang",
+     "desc": "Affiches pour le restaurant Chikin Bang : les supports principaux de leurs dernières campagnes, sucrées comme salées. Une direction artistique colorée, des affiches remplies d’informations et beaucoup de fantaisie — tout ce que représente la marque."
+    }
+   ],
+   "details": {
+    "chikin-bang": {
+     "slug": "chikin-bang",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Chikin Bang",
+     "desc": "Affiches pour le restaurant Chikin Bang : les supports principaux de leurs dernières campagnes, sucrées comme salées. Une direction artistique colorée, des affiches remplies d’informations et beaucoup de fantaisie — tout ce que représente la marque.",
+     "year": "2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/chikin/chikin-korean-burgers.jpg",
+       "alt": "Chikin Bang — Affiche",
+       "w": 1240,
+       "h": 1754,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikin/chikin-paques.jpg",
+       "alt": "Chikin Bang — déclinaison 1",
+       "w": 874,
+       "h": 1240,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikin/chikin-cheddar.jpg",
+       "alt": "Chikin Bang — déclinaison 2",
+       "w": 1240,
+       "h": 1754,
+       "ar": null
+      },
+      {
+       "src": "/projects/p23.jpg",
+       "alt": "Chikin Bang — déclinaison 3",
+       "w": 1400,
+       "h": 1980,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "gomu-californian": {
+     "slug": "gomu-californian",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Gomu Californian",
+     "desc": "La gamme Californian est un menu de burgers inspirés de ce qu’on retrouve aux États-Unis. Des produits simples, économiques mais terriblement efficaces en bouche, mis en valeur avec un style rétro et américain.",
+     "year": "2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/californian/cal-jalapeno-1.jpg",
+       "alt": "Gomu Californian — 1",
+       "w": null,
+       "h": null,
+       "ar": "1240/1753"
+      },
+      {
+       "src": "/projects/californian/cal-collection.jpg",
+       "alt": "Gomu Californian — 2",
+       "w": null,
+       "h": null,
+       "ar": "1240/1753"
+      },
+      {
+       "src": "/projects/californian/cal-cheese.jpg",
+       "alt": "Gomu Californian — 3",
+       "w": null,
+       "h": null,
+       "ar": "1240/1753"
+      },
+      {
+       "src": "/projects/californian/cal-jalapeno-2.jpg",
+       "alt": "Gomu Californian — 4",
+       "w": null,
+       "h": null,
+       "ar": "1240/1753"
+      },
+      {
+       "src": "/projects/californian/cal-californians.jpg",
+       "alt": "Gomu Californian — 5",
+       "w": null,
+       "h": null,
+       "ar": "1240/1753"
+      },
+      {
+       "src": "/projects/p16.jpg",
+       "alt": "Gomu Californian — 6",
+       "w": null,
+       "h": null,
+       "ar": "1240/1753"
+      }
+     ],
+     "cols": "2"
+    },
+    "gomu-jalapeno": {
+     "slug": "gomu-jalapeno",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Gomu Jalapeño",
+     "desc": "Cette affiche présente les produits et offres d’une nouvelle campagne des restaurants GOMU, à travers de nouveaux parfums, de nouvelles saveurs et une identité nouvelle.",
+     "year": "2025",
+     "layout": "single",
+     "images": [
+      {
+       "src": "/projects/p21.jpg",
+       "alt": "Gomu Jalapeño — Affiche",
+       "w": 1400,
+       "h": 1947,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "gomu-le-mans": {
+     "slug": "gomu-le-mans",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Gomu × Le Mans",
+     "desc": "Un support de communication pour GOMU au moment des 24h du Mans. On y retrouve le côté asiatique de la marque, le menu promu lors de la campagne ainsi qu’une voiture rappelant les 24h du Mans et l’univers Tokyo Drift.",
+     "year": "2025",
+     "layout": "single",
+     "images": [
+      {
+       "src": "/projects/p17.jpg",
+       "alt": "Gomu × Le Mans — Affiche",
+       "w": 1400,
+       "h": 1961,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "gomu-waffle": {
+     "slug": "gomu-waffle",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Gomu Waffle",
+     "desc": "Cette affiche promeut la nouvelle Bubble Waffle GOMU. Un produit d’été, d’où ces couleurs plutôt vives et cet environnement frais.",
+     "year": "2025",
+     "layout": "single",
+     "images": [
+      {
+       "src": "/projects/gomu-waffle.jpg",
+       "alt": "Gomu Waffle — Affiche",
+       "w": 1400,
+       "h": 1985,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "korean-gomu": {
+     "slug": "korean-gomu",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Korean Gomu",
+     "desc": "Campagne de communication GOMU portée sur la culture coréenne, déclinée en deux ambiances autour des trois produits phares.",
+     "year": "2025",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/p19.jpg",
+       "alt": "Korean Gomu — Affiche",
+       "w": 1400,
+       "h": 1981,
+       "ar": null
+      },
+      {
+       "src": "/projects/p20.jpg",
+       "alt": "Korean Gomu — déclinaison 1",
+       "w": 1400,
+       "h": 1983,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "le-jour-de-la-nuit": {
+     "slug": "le-jour-de-la-nuit",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Le Jour de la Nuit",
+     "desc": "Le Jour de la Nuit est un festival combattant les pollutions lumineuses. Pour cette affiche, un chat dans un univers nocturne — symbole de la nature pouvant regarder et profiter pleinement du ciel et des étoiles, sans aucune pollution lumineuse.",
+     "year": "2024",
+     "layout": "single",
+     "images": [
+      {
+       "src": "/projects/jour-de-la-nuit.jpg",
+       "alt": "Le Jour de la Nuit — Affiche",
+       "w": 1240,
+       "h": 1754,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "spike": {
+     "slug": "spike",
+     "cat": "affiches",
+     "tag": "Affiche",
+     "title": "Spike",
+     "desc": "Le support de communication principal du projet Spike : une chaussure se noyant dans l’eau, rappelant le plastique utilisé pour sa fabrication. Le but est de ressentir une forme de culpabilité — les dernières bulles d’air comme dernier souffle, une chute dans des eaux sombres, et de l’eau sur toute l’affiche comme si, pour la lire, il fallait être en apnée.",
+     "year": "2022",
+     "layout": "single",
+     "images": [
+      {
+       "src": "/projects/spike-affiche.jpg",
+       "alt": "Spike — Affiche",
+       "w": 1240,
+       "h": 1831,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    }
+   }
+  },
+  "autres-projets": {
+   "slug": "autres-projets",
+   "title": "projets prints",
+   "num": "03",
+   "kicker": "Direction artistique",
+   "projects": [
+    {
+     "slug": "birdz",
+     "cover": "/projects/birdz-logo-blanc.jpg",
+     "tag": "Menu",
+     "title": "Birdz",
+     "desc": "Le menu du restaurant BIRDZ devait être en adéquation avec l’univers de la marque, inspirée des restaurants de poulet américains type « Nashville ». L’objectif : réaliser un menu avec les codes de la marque."
+    },
+    {
+     "slug": "chikin-bang",
+     "cover": "/projects/chikinpack/cp-corndog-jaune-thumb.jpg",
+     "tag": "Packaging",
+     "title": "Chikin Bang",
+     "desc": "Chikin Bang, restaurant de street food coréenne, m’a demandé de nouveaux packagings pour leurs corndogs, tout en gardant le style pop coréen que l’on retrouve dans l’identité de leurs restaurants."
+    },
+    {
+     "slug": "somar",
+     "cover": "/projects/somar/somar-mockup.jpg",
+     "tag": "Menu",
+     "title": "Somar",
+     "desc": "Le SOMAR est un restaurant de produits principalement marins sur la côte bauloise. Une carte complète à refaire de zéro pour s’installer dans un style plus moderne : des couleurs proches de la carte originelle mais plus dans l’air du temps, et un choix typographique réfléchi entre modernité et identité."
+    }
+   ],
+   "details": {
+    "birdz": {
+     "slug": "birdz",
+     "cat": "autres-projets",
+     "tag": "Menu",
+     "title": "Birdz",
+     "desc": "Le menu du restaurant BIRDZ devait être en adéquation avec l’univers de la marque, inspirée des restaurants de poulet américains type « Nashville ». L’objectif : réaliser un menu avec les codes de la marque.",
+     "year": "2025",
+     "layout": "photo",
+     "images": [
+      {
+       "src": "/projects/birdzmenu/birdz-menu-1.jpg",
+       "alt": "Birdz — Menu",
+       "w": 1200,
+       "h": 1527,
+       "ar": null
+      },
+      {
+       "src": "/projects/birdzmenu/birdz-menu-2.jpg",
+       "alt": "Birdz — déclinaison 1",
+       "w": 1200,
+       "h": 1527,
+       "ar": null
+      },
+      {
+       "src": "/projects/birdzmenu/birdz-menu-3.jpg",
+       "alt": "Birdz — déclinaison 2",
+       "w": 1200,
+       "h": 1527,
+       "ar": null
+      },
+      {
+       "src": "/projects/birdzmenu/birdz-menu-4.jpg",
+       "alt": "Birdz — déclinaison 3",
+       "w": 1200,
+       "h": 1527,
+       "ar": null
+      },
+      {
+       "src": "/projects/birdzmenu/birdz-menu-5.jpg",
+       "alt": "Birdz — déclinaison 4",
+       "w": 1200,
+       "h": 1527,
+       "ar": null
+      },
+      {
+       "src": "/projects/birdzmenu/birdz-menu-6.jpg",
+       "alt": "Birdz — déclinaison 5",
+       "w": 1200,
+       "h": 1527,
+       "ar": null
+      }
+     ],
+     "cols": "photo3"
+    },
+    "chikin-bang": {
+     "slug": "chikin-bang",
+     "cat": "autres-projets",
+     "tag": "Packaging",
+     "title": "Chikin Bang",
+     "desc": "Chikin Bang, restaurant de street food coréenne, m’a demandé de nouveaux packagings pour leurs corndogs, tout en gardant le style pop coréen que l’on retrouve dans l’identité de leurs restaurants.",
+     "year": "2025",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/chikinpack/cp-corndog-jaune.jpg",
+       "alt": "Chikin Bang — Packaging",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-wings-violet.jpg",
+       "alt": "Chikin Bang — déclinaison 1",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-corndog-rouge.jpg",
+       "alt": "Chikin Bang — déclinaison 2",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-wings-jaune.jpg",
+       "alt": "Chikin Bang — déclinaison 3",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-corndog-bleu.jpg",
+       "alt": "Chikin Bang — déclinaison 4",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-wings-rouge.jpg",
+       "alt": "Chikin Bang — déclinaison 5",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-corndog-violet.jpg",
+       "alt": "Chikin Bang — déclinaison 6",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      },
+      {
+       "src": "/projects/chikinpack/cp-wings-bleu.jpg",
+       "alt": "Chikin Bang — déclinaison 7",
+       "w": 1500,
+       "h": 1125,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "somar": {
+     "slug": "somar",
+     "cat": "autres-projets",
+     "tag": "Menu",
+     "title": "Somar",
+     "desc": "Le SOMAR est un restaurant de produits principalement marins sur la côte bauloise. Une carte complète à refaire de zéro pour s’installer dans un style plus moderne : des couleurs proches de la carte originelle mais plus dans l’air du temps, et un choix typographique réfléchi entre modernité et identité.",
+     "year": "2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/somar/somar-mockup.jpg",
+       "alt": "Somar — Menu",
+       "w": 1600,
+       "h": 1066,
+       "ar": null
+      },
+      {
+       "src": "/projects/somar/somar-menu-1.jpg",
+       "alt": "Somar — déclinaison 1",
+       "w": 1500,
+       "h": 1061,
+       "ar": null
+      },
+      {
+       "src": "/projects/somar/somar-menu-2.jpg",
+       "alt": "Somar — déclinaison 2",
+       "w": 1500,
+       "h": 1061,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    }
+   }
+  },
+  "logos": {
+   "slug": "logos",
+   "title": "logos",
+   "num": "07",
+   "kicker": "Direction artistique",
+   "projects": [
+    {
+     "slug": "atlantic-bateaux-piriac",
+     "cover": "/projects/logo-atlantic-u.jpg",
+     "tag": "Logo",
+     "title": "Atlantic Bateaux Piriac",
+     "desc": "Atlantic Bateaux est une entreprise qui, comme son nom l’indique, est dans le nautisme. La demande était de remettre à neuf leur logo vieux de 15 ans. Dans cette proposition, nous retrouvons le design du bateau de l’ancien logo mais en simplifié et plus moderne, tout comme la typo, plus actuelle."
+    },
+    {
+     "slug": "spike",
+     "cover": "/projects/logo-spike-u.jpg",
+     "tag": "Logo",
+     "title": "Spike",
+     "desc": "Spike est le nom de l’entreprise que j’ai créée pour mon projet de fin d’année en Design Graphique, dans le domaine de l’équipementier sportif et notamment le football. Cette marque fabrique ses produits à l’aide de plastiques des océans et des plages : le S de Spike, le cycle de vie infini du plastique et les crampons avec les deux cercles au centre."
+    },
+    {
+     "slug": "rooster",
+     "cover": "/projects/logo-rooster-u.jpg",
+     "tag": "Logo",
+     "title": "Rooster",
+     "desc": "Rooster est une marque de restaurant de poulet braisé. L’objectif était d’avoir une identité visuelle forte, sortant des codes classiques du poulet (couleurs chaudes), et d’assumer pleinement ce virage à 180 degrés."
+    },
+    {
+     "slug": "happy-propaganda",
+     "cover": "/projects/logo-happy-u.jpg",
+     "tag": "Logo",
+     "title": "Happy Propaganda",
+     "desc": "Happy Propaganda est une agence de communication qui désirait une identité visuelle forte et assumée, avec un œil et un cœur dedans."
+    },
+    {
+     "slug": "first-touch",
+     "cover": "/projects/firsttouch/ft-gradient.jpg",
+     "tag": "Logo",
+     "title": "First Touch",
+     "desc": "First Touch est une agence de joueurs et joueuses de football. L’objectif était d’avoir un logo stable et dynamique avec les critères classiques d’un logo de sport, décliné en deux versions : une couleur claire, simple et douce, et un dégradé de bleus pour un côté plus sport, plus dynamique."
+    },
+    {
+     "slug": "le-charles",
+     "cover": "/projects/logo-le-charles-u.jpg",
+     "tag": "Logo",
+     "title": "Le Charles",
+     "desc": "Le Charles est un bar / restaurant situé dans la périphérie nantaise. La demande était de créer un logo pour ce nouveau bar, avec un cafard et une licorne pour le représenter."
+    },
+    {
+     "slug": "oh-damned",
+     "cover": "/projects/logo-oh-damned-u.jpg",
+     "tag": "Logo",
+     "title": "Oh Damned",
+     "desc": "Oh Damned, une nouvelle marque de cookies sur Paris, souhaitant une DA simple, épurée et réconfortante attirant les plus jeunes comme les gourmands les plus âgés. L’objectif est d’instaurer un effet de douceur et de confort pour le consommateur, avec un produit de qualité et une DA sans faute."
+    }
+   ],
+   "details": {
+    "atlantic-bateaux-piriac": {
+     "slug": "atlantic-bateaux-piriac",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "Atlantic Bateaux Piriac",
+     "desc": "Atlantic Bateaux est une entreprise qui, comme son nom l’indique, est dans le nautisme. La demande était de remettre à neuf leur logo vieux de 15 ans. Dans cette proposition, nous retrouvons le design du bateau de l’ancien logo mais en simplifié et plus moderne, tout comme la typo, plus actuelle.",
+     "year": "2024",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/logo-atlantic-u.jpg",
+       "alt": "Atlantic Bateaux Piriac — Logo",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/atlantic/atlantic-noir-blanc.jpg",
+       "alt": "Atlantic Bateaux Piriac — déclinaison 1",
+       "w": 1500,
+       "h": 879,
+       "ar": null
+      },
+      {
+       "src": "/projects/atlantic/atlantic-blanc-noir.jpg",
+       "alt": "Atlantic Bateaux Piriac — déclinaison 2",
+       "w": 1500,
+       "h": 879,
+       "ar": null
+      },
+      {
+       "src": "/projects/atlantic/atlantic-noir-argent.jpg",
+       "alt": "Atlantic Bateaux Piriac — déclinaison 3",
+       "w": 1500,
+       "h": 879,
+       "ar": null
+      },
+      {
+       "src": "/projects/atlantic/atlantic-argent-noir.jpg",
+       "alt": "Atlantic Bateaux Piriac — déclinaison 4",
+       "w": 1500,
+       "h": 879,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "first-touch": {
+     "slug": "first-touch",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "First Touch",
+     "desc": "First Touch est une agence de joueurs et joueuses de football. L’objectif était d’avoir un logo stable et dynamique avec les critères classiques d’un logo de sport, décliné en deux versions : une couleur claire, simple et douce, et un dégradé de bleus pour un côté plus sport, plus dynamique.",
+     "year": "2025",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/firsttouch/ft-gradient.jpg",
+       "alt": "First Touch — Logo",
+       "w": 1600,
+       "h": 900,
+       "ar": null
+      },
+      {
+       "src": "/projects/firsttouch/ft-logo-agency.jpg",
+       "alt": "First Touch — déclinaison 1",
+       "w": 1500,
+       "h": 843,
+       "ar": null
+      },
+      {
+       "src": "/projects/firsttouch/ft-icon-light.jpg",
+       "alt": "First Touch — déclinaison 2",
+       "w": 1500,
+       "h": 844,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "happy-propaganda": {
+     "slug": "happy-propaganda",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "Happy Propaganda",
+     "desc": "Happy Propaganda est une agence de communication qui désirait une identité visuelle forte et assumée, avec un œil et un cœur dedans.",
+     "year": "2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/logo-happy-u.jpg",
+       "alt": "Happy Propaganda — Logo",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/happy/happy-rouge.jpg",
+       "alt": "Happy Propaganda — déclinaison 1",
+       "w": 1500,
+       "h": 843,
+       "ar": null
+      },
+      {
+       "src": "/projects/happy/happy-dark.jpg",
+       "alt": "Happy Propaganda — déclinaison 2",
+       "w": 1500,
+       "h": 843,
+       "ar": null
+      },
+      {
+       "src": "/projects/happy/happy-blanc.jpg",
+       "alt": "Happy Propaganda — déclinaison 3",
+       "w": 1500,
+       "h": 843,
+       "ar": null
+      },
+      {
+       "src": "/projects/happy/happy-dark-mono.jpg",
+       "alt": "Happy Propaganda — déclinaison 4",
+       "w": 1500,
+       "h": 843,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "le-charles": {
+     "slug": "le-charles",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "Le Charles",
+     "desc": "Le Charles est un bar / restaurant situé dans la périphérie nantaise. La demande était de créer un logo pour ce nouveau bar, avec un cafard et une licorne pour le représenter.",
+     "year": "2024",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/logo-le-charles-u.jpg",
+       "alt": "Le Charles — Logo",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/lecharles/charles-mockup.jpg",
+       "alt": "Le Charles — déclinaison 1",
+       "w": 1500,
+       "h": 1000,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "oh-damned": {
+     "slug": "oh-damned",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "Oh Damned",
+     "desc": "Oh Damned, une nouvelle marque de cookies sur Paris, souhaitant une DA simple, épurée et réconfortante attirant les plus jeunes comme les gourmands les plus âgés. L’objectif est d’instaurer un effet de douceur et de confort pour le consommateur, avec un produit de qualité et une DA sans faute.",
+     "year": "2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/logo-oh-damned-u.jpg",
+       "alt": "Oh Damned — Logo",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/ohdamned/od-dark.jpg",
+       "alt": "Oh Damned — déclinaison 1",
+       "w": 1400,
+       "h": 839,
+       "ar": null
+      },
+      {
+       "src": "/projects/ohdamned/od-brun.jpg",
+       "alt": "Oh Damned — déclinaison 2",
+       "w": 1400,
+       "h": 833,
+       "ar": null
+      },
+      {
+       "src": "/projects/ohdamned/od-cream.jpg",
+       "alt": "Oh Damned — déclinaison 3",
+       "w": 1400,
+       "h": 840,
+       "ar": null
+      },
+      {
+       "src": "/projects/ohdamned/od-dark-outline-big.jpg",
+       "alt": "Oh Damned — déclinaison 4",
+       "w": 1400,
+       "h": 680,
+       "ar": null
+      },
+      {
+       "src": "/projects/ohdamned/od-brun-fonce.jpg",
+       "alt": "Oh Damned — déclinaison 5",
+       "w": 1400,
+       "h": 837,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "rooster": {
+     "slug": "rooster",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "Rooster",
+     "desc": "Rooster est une marque de restaurant de poulet braisé. L’objectif était d’avoir une identité visuelle forte, sortant des codes classiques du poulet (couleurs chaudes), et d’assumer pleinement ce virage à 180 degrés.",
+     "year": "2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/logo-rooster-u.jpg",
+       "alt": "Rooster — Logo",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/rooster/rooster-word-violet.jpg",
+       "alt": "Rooster — déclinaison 1",
+       "w": 1500,
+       "h": 844,
+       "ar": null
+      },
+      {
+       "src": "/projects/rooster/rooster-icon-ton.jpg",
+       "alt": "Rooster — déclinaison 2",
+       "w": 1500,
+       "h": 844,
+       "ar": null
+      },
+      {
+       "src": "/projects/rooster/rooster-word-blanc.jpg",
+       "alt": "Rooster — déclinaison 3",
+       "w": 1500,
+       "h": 844,
+       "ar": null
+      },
+      {
+       "src": "/projects/rooster/rooster-icon-violet.jpg",
+       "alt": "Rooster — déclinaison 4",
+       "w": 1500,
+       "h": 844,
+       "ar": null
+      },
+      {
+       "src": "/projects/rooster/rooster-word-ton.jpg",
+       "alt": "Rooster — déclinaison 5",
+       "w": 1500,
+       "h": 843,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "spike": {
+     "slug": "spike",
+     "cat": "logos",
+     "tag": "Logo",
+     "title": "Spike",
+     "desc": "Spike est le nom de l’entreprise que j’ai créée pour mon projet de fin d’année en Design Graphique, dans le domaine de l’équipementier sportif et notamment le football. Cette marque fabrique ses produits à l’aide de plastiques des océans et des plages : le S de Spike, le cycle de vie infini du plastique et les crampons avec les deux cercles au centre.",
+     "year": "2022",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/logo-spike-u.jpg",
+       "alt": "Spike — Logo",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/spike/spike-blanc-noir.jpg",
+       "alt": "Spike — déclinaison 1",
+       "w": 1080,
+       "h": 1083,
+       "ar": null
+      },
+      {
+       "src": "/projects/spike/spike-blanc-vert.jpg",
+       "alt": "Spike — déclinaison 2",
+       "w": 1080,
+       "h": 1083,
+       "ar": null
+      },
+      {
+       "src": "/projects/spike/spike-vert-blanc.jpg",
+       "alt": "Spike — déclinaison 3",
+       "w": 1080,
+       "h": 1080,
+       "ar": null
+      },
+      {
+       "src": "/projects/spike/spike-mockup.jpg",
+       "alt": "Spike — déclinaison 4",
+       "w": 1500,
+       "h": 999,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    }
+   }
+  },
+  "motion-designs": {
+   "slug": "motion-designs",
+   "title": "motion designs",
+   "num": "02",
+   "kicker": "Direction artistique",
+   "projects": [
+    {
+     "slug": "deezer",
+     "cover": "/projects/motion-deezer.jpg",
+     "tag": "Motion Design",
+     "title": "Deezer",
+     "desc": "Un motion design pour Deezer Premium. Nous désirions une animation haute en couleur, en mouvement et en profondeur, comme ce que peut nous partager Deezer. Tout a été créé pour cette animation, y compris la musique."
+    },
+    {
+     "slug": "spike",
+     "cover": "/projects/motion-spike.jpg",
+     "tag": "Motion Design",
+     "title": "Spike",
+     "desc": "Ce motion design fait partie de mon projet de fin d’études. La communication globale est basée sur le côté écologique de la marque ; cette animation montre la qualité de la chaussure, d’une bouteille dans la mer pour finir en apothéose dans l’espace."
+    }
+   ],
+   "details": {
+    "deezer": {
+     "slug": "deezer",
+     "cat": "motion-designs",
+     "tag": "Motion Design",
+     "title": "Deezer",
+     "desc": "Un motion design pour Deezer Premium. Nous désirions une animation haute en couleur, en mouvement et en profondeur, comme ce que peut nous partager Deezer. Tout a été créé pour cette animation, y compris la musique.",
+     "year": "2021",
+     "video": "https://youtu.be/RIjTaoSKWug",
+     "video_label": "Voir la vidéo",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/motion-deezer-main.jpg",
+       "alt": "Deezer — Motion Design",
+       "w": 1400,
+       "h": 1400,
+       "ar": null
+      },
+      {
+       "src": "/projects/deezermotion/deezer-motion-1.jpg",
+       "alt": "Deezer — déclinaison 1",
+       "w": 1500,
+       "h": 874,
+       "ar": null
+      },
+      {
+       "src": "/projects/deezermotion/deezer-motion-2.jpg",
+       "alt": "Deezer — déclinaison 2",
+       "w": 1500,
+       "h": 797,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    },
+    "spike": {
+     "slug": "spike",
+     "cat": "motion-designs",
+     "tag": "Motion Design",
+     "title": "Spike",
+     "desc": "Ce motion design fait partie de mon projet de fin d’études. La communication globale est basée sur le côté écologique de la marque ; cette animation montre la qualité de la chaussure, d’une bouteille dans la mer pour finir en apothéose dans l’espace.",
+     "year": "2021",
+     "video": "https://youtu.be/K8BP2xkXkb8",
+     "video_label": "Voir la vidéo",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/p13.jpg",
+       "alt": "Spike — Motion Design",
+       "w": 1400,
+       "h": 1103,
+       "ar": null
+      },
+      {
+       "src": "/projects/spikemotion/spike-mer.jpg",
+       "alt": "Spike — déclinaison 1",
+       "w": 1500,
+       "h": 821,
+       "ar": null
+      },
+      {
+       "src": "/projects/spikemotion/spike-warning.jpg",
+       "alt": "Spike — déclinaison 2",
+       "w": 1500,
+       "h": 815,
+       "ar": null
+      }
+     ],
+     "cols": "1"
+    }
+   }
+  },
+  "photographie": {
+   "slug": "photographie",
+   "title": "photographie",
+   "num": "03",
+   "kicker": "Direction artistique",
+   "projects": [
+    {
+     "slug": "raffine",
+     "cover": "/projects/raffine/raffine-21.jpg",
+     "tag": "Photographie",
+     "title": "Raffiné",
+     "desc": "Raffiné est un restaurant premium, cuisinant de bons produits dans un établissement visuellement très beau. Les photos devaient représenter le restaurant et alimenter sa belle image."
+    },
+    {
+     "slug": "birdz",
+     "cover": "/projects/birdz-photo/birdz-13.jpg",
+     "tag": "Photographie",
+     "title": "Birdz",
+     "desc": "Avant son ouverture, un shooting produits de Birdz pour ses menus, ses visuels et ses réseaux, afin d’exposer partout sa gamme de produits Nashville. En voici une légère partie sur l’ensemble des photos prises."
+    },
+    {
+     "slug": "championnat-national",
+     "cover": "/projects/national/national-19.jpg",
+     "tag": "Photographie",
+     "title": "Championnat National",
+     "desc": "Aïman et Ilan évoluent tous les deux en U19 National. Ayant la possibilité de signer un contrat professionnel, leur image doit être soignée — et cela commence par la photographie en bord de terrain. Je suis chargé de les photographier pendant leurs matchs, puis de traiter les images pour leurs réseaux."
+    }
+   ],
+   "details": {
+    "birdz": {
+     "slug": "birdz",
+     "cat": "photographie",
+     "tag": "Photographie",
+     "title": "Birdz",
+     "desc": "Avant son ouverture, un shooting produits de Birdz pour ses menus, ses visuels et ses réseaux, afin d’exposer partout sa gamme de produits Nashville. En voici une légère partie sur l’ensemble des photos prises.",
+     "year": "2025",
+     "layout": "photo",
+     "images": [
+      {
+       "src": "/projects/birdz-photo/birdz-13.jpg",
+       "alt": "Birdz — 1",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-01.jpg",
+       "alt": "Birdz — 2",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-02.jpg",
+       "alt": "Birdz — 3",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-03.jpg",
+       "alt": "Birdz — 4",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-04.jpg",
+       "alt": "Birdz — 5",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-05.jpg",
+       "alt": "Birdz — 6",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-06.jpg",
+       "alt": "Birdz — 7",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-07.jpg",
+       "alt": "Birdz — 8",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-08.jpg",
+       "alt": "Birdz — 9",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-09.jpg",
+       "alt": "Birdz — 10",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-11.jpg",
+       "alt": "Birdz — 11",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-12.jpg",
+       "alt": "Birdz — 12",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/p35.jpg",
+       "alt": "Birdz — 13",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-14.jpg",
+       "alt": "Birdz — 14",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-15.jpg",
+       "alt": "Birdz — 15",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      },
+      {
+       "src": "/projects/birdz-photo/birdz-16.jpg",
+       "alt": "Birdz — 16",
+       "w": null,
+       "h": null,
+       "ar": "3/2"
+      }
+     ],
+     "cols": "photo4"
+    },
+    "championnat-national": {
+     "slug": "championnat-national",
+     "cat": "photographie",
+     "tag": "Photographie",
+     "title": "Championnat National",
+     "desc": "Aïman et Ilan évoluent tous les deux en U19 National. Ayant la possibilité de signer un contrat professionnel, leur image doit être soignée — et cela commence par la photographie en bord de terrain. Je suis chargé de les photographier pendant leurs matchs, puis de traiter les images pour leurs réseaux.",
+     "year": "2025–2026",
+     "layout": "photo",
+     "images": [
+      {
+       "src": "/projects/national/national-19.jpg",
+       "alt": "Championnat National — 1",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-08.jpg",
+       "alt": "Championnat National — 2",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-01.jpg",
+       "alt": "Championnat National — 3",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-09.jpg",
+       "alt": "Championnat National — 4",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-02.jpg",
+       "alt": "Championnat National — 5",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-10.jpg",
+       "alt": "Championnat National — 6",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-03.jpg",
+       "alt": "Championnat National — 7",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-11.jpg",
+       "alt": "Championnat National — 8",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-04.jpg",
+       "alt": "Championnat National — 9",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-12.jpg",
+       "alt": "Championnat National — 10",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-05.jpg",
+       "alt": "Championnat National — 11",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-13.jpg",
+       "alt": "Championnat National — 12",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-06.jpg",
+       "alt": "Championnat National — 13",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-14.jpg",
+       "alt": "Championnat National — 14",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-07.jpg",
+       "alt": "Championnat National — 15",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-15.jpg",
+       "alt": "Championnat National — 16",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-18.jpg",
+       "alt": "Championnat National — 17",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-16.jpg",
+       "alt": "Championnat National — 18",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/p31.jpg",
+       "alt": "Championnat National — 19",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/national/national-17.jpg",
+       "alt": "Championnat National — 20",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      }
+     ],
+     "cols": "photo4"
+    },
+    "raffine": {
+     "slug": "raffine",
+     "cat": "photographie",
+     "tag": "Photographie",
+     "title": "Raffiné",
+     "desc": "Raffiné est un restaurant premium, cuisinant de bons produits dans un établissement visuellement très beau. Les photos devaient représenter le restaurant et alimenter sa belle image.",
+     "year": "2025",
+     "layout": "photo",
+     "images": [
+      {
+       "src": "/projects/raffine/raffine-21.jpg",
+       "alt": "Raffiné — 1",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-01.jpg",
+       "alt": "Raffiné — 2",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-02.jpg",
+       "alt": "Raffiné — 3",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-03.jpg",
+       "alt": "Raffiné — 4",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-04.jpg",
+       "alt": "Raffiné — 5",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-05.jpg",
+       "alt": "Raffiné — 6",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-06.jpg",
+       "alt": "Raffiné — 7",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-07.jpg",
+       "alt": "Raffiné — 8",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-08.jpg",
+       "alt": "Raffiné — 9",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-09.jpg",
+       "alt": "Raffiné — 10",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-10.jpg",
+       "alt": "Raffiné — 11",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-11.jpg",
+       "alt": "Raffiné — 12",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-12.jpg",
+       "alt": "Raffiné — 13",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-13.jpg",
+       "alt": "Raffiné — 14",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-14.jpg",
+       "alt": "Raffiné — 15",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-15.jpg",
+       "alt": "Raffiné — 16",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-16.jpg",
+       "alt": "Raffiné — 17",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-17.jpg",
+       "alt": "Raffiné — 18",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-18.jpg",
+       "alt": "Raffiné — 19",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-19.jpg",
+       "alt": "Raffiné — 20",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-20.jpg",
+       "alt": "Raffiné — 21",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/p33.jpg",
+       "alt": "Raffiné — 22",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-22.jpg",
+       "alt": "Raffiné — 23",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-23.jpg",
+       "alt": "Raffiné — 24",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-24.jpg",
+       "alt": "Raffiné — 25",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-25.jpg",
+       "alt": "Raffiné — 26",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-26.jpg",
+       "alt": "Raffiné — 27",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-27.jpg",
+       "alt": "Raffiné — 28",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-28.jpg",
+       "alt": "Raffiné — 29",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-29.jpg",
+       "alt": "Raffiné — 30",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-30.jpg",
+       "alt": "Raffiné — 31",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-31.jpg",
+       "alt": "Raffiné — 32",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-32.jpg",
+       "alt": "Raffiné — 33",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-33.jpg",
+       "alt": "Raffiné — 34",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-34.jpg",
+       "alt": "Raffiné — 35",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-35.jpg",
+       "alt": "Raffiné — 36",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-36.jpg",
+       "alt": "Raffiné — 37",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      },
+      {
+       "src": "/projects/raffine/raffine-37.jpg",
+       "alt": "Raffiné — 38",
+       "w": null,
+       "h": null,
+       "ar": "2/3"
+      }
+     ],
+     "cols": "photo4"
+    }
+   }
+  },
+  "visuels-instagram": {
+   "slug": "visuels-instagram",
+   "title": "visuels instagram",
+   "num": "05",
+   "kicker": "Direction artistique",
+   "projects": [
+    {
+     "slug": "uefa-youth-league",
+     "cover": "/projects/p25.jpg",
+     "tag": "Visuels Instagram",
+     "title": "UEFA Youth League",
+     "desc": "Tom Mabon, gardien de l’équipe des jeunes du FC Nantes, m’a fait confiance pour ses visuels de matchs durant leur parcours historique en coupe d’Europe, tout comme ses coéquipiers Louis Leroux et Mathis Philippe. Pour chacun, j’ai cherché des visuels différents, avec des techniques et thématiques variées."
+    },
+    {
+     "slug": "championnat-de-france",
+     "cover": "/projects/p26.jpg",
+     "tag": "Visuels Instagram",
+     "title": "Championnat de France",
+     "desc": "Ces visuels présentent la nouvelle saison de Ligue 1 McDonald’s. On y retrouve des éléments rappelant l’identité des clubs et des villes par les couleurs, les joueurs et les références visuelles."
+    },
+    {
+     "slug": "ilan-djadja",
+     "cover": "/projects/ilan/ilan-dfco.jpg",
+     "tag": "Visuels Instagram",
+     "title": "Ilan Djadja",
+     "desc": "Ilan est un joueur de football évoluant en U19 National. Je suis chargé de le photographier pendant ses matchs et de lui faire des visuels pour tous ses rendez-vous du week-end contre des gros clubs, notamment l’OL."
+    },
+    {
+     "slug": "europa-league",
+     "cover": "/projects/p28.jpg",
+     "tag": "Visuels Instagram",
+     "title": "Europa League",
+     "desc": "Quentin Merlin, ancien joueur de l’Olympique de Marseille, m’a demandé de réaliser deux visuels pour ses matchs de coupe d’Europe contre l’Atalanta de Bergame et le Shakhtar. Deux créations bien différentes, montrant l’enjeu de l’événement pour le joueur et l’équipe."
+    },
+    {
+     "slug": "aiman",
+     "cover": "/projects/aiman/aiman-orleans.jpg",
+     "tag": "Visuels Instagram",
+     "title": "Aïman",
+     "desc": "Aïman est un joueur de football évoluant en U19 National. Je suis chargé de le photographier pendant ses matchs et de lui faire des visuels pour tous ses rendez-vous du week-end contre des gros clubs, notamment le PSG."
+    }
+   ],
+   "details": {
+    "aiman": {
+     "slug": "aiman",
+     "cat": "visuels-instagram",
+     "tag": "Visuels Instagram",
+     "title": "Aïman",
+     "desc": "Aïman est un joueur de football évoluant en U19 National. Je suis chargé de le photographier pendant ses matchs et de lui faire des visuels pour tous ses rendez-vous du week-end contre des gros clubs, notamment le PSG.",
+     "year": "2025–2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/aiman/aiman-orleans.jpg",
+       "alt": "Aïman — Visuels Instagram",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/aiman/aiman-amiens.jpg",
+       "alt": "Aïman — déclinaison 1",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/p29.jpg",
+       "alt": "Aïman — déclinaison 2",
+       "w": 1400,
+       "h": 2485,
+       "ar": null
+      },
+      {
+       "src": "/projects/aiman/aiman-quevilly.jpg",
+       "alt": "Aïman — déclinaison 3",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/aiman/aiman-racing.jpg",
+       "alt": "Aïman — déclinaison 4",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/aiman/aiman-sarcelles.jpg",
+       "alt": "Aïman — déclinaison 5",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "championnat-de-france": {
+     "slug": "championnat-de-france",
+     "cat": "visuels-instagram",
+     "tag": "Visuels Instagram",
+     "title": "Championnat de France",
+     "desc": "Ces visuels présentent la nouvelle saison de Ligue 1 McDonald’s. On y retrouve des éléments rappelant l’identité des clubs et des villes par les couleurs, les joueurs et les références visuelles.",
+     "year": "2025",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/p26.jpg",
+       "alt": "Championnat de France — Visuels Instagram",
+       "w": 1400,
+       "h": 1751,
+       "ar": null
+      },
+      {
+       "src": "/projects/cdf/cdf-greenwood.jpg",
+       "alt": "Championnat de France — déclinaison 1",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/cdf/cdf-cowboy.jpg",
+       "alt": "Championnat de France — déclinaison 2",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      },
+      {
+       "src": "/projects/cdf/cdf-saison.jpg",
+       "alt": "Championnat de France — déclinaison 3",
+       "w": 1080,
+       "h": 1350,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "europa-league": {
+     "slug": "europa-league",
+     "cat": "visuels-instagram",
+     "tag": "Visuels Instagram",
+     "title": "Europa League",
+     "desc": "Quentin Merlin, ancien joueur de l’Olympique de Marseille, m’a demandé de réaliser deux visuels pour ses matchs de coupe d’Europe contre l’Atalanta de Bergame et le Shakhtar. Deux créations bien différentes, montrant l’enjeu de l’événement pour le joueur et l’équipe.",
+     "year": "2024",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/p28.jpg",
+       "alt": "Europa League — Visuels Instagram",
+       "w": 1400,
+       "h": 2490,
+       "ar": null
+      },
+      {
+       "src": "/projects/europa/europa-shakhtar.jpg",
+       "alt": "Europa League — déclinaison 1",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "ilan-djadja": {
+     "slug": "ilan-djadja",
+     "cat": "visuels-instagram",
+     "tag": "Visuels Instagram",
+     "title": "Ilan Djadja",
+     "desc": "Ilan est un joueur de football évoluant en U19 National. Je suis chargé de le photographier pendant ses matchs et de lui faire des visuels pour tous ses rendez-vous du week-end contre des gros clubs, notamment l’OL.",
+     "year": "2025–2026",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/ilan/ilan-dfco.jpg",
+       "alt": "Ilan Djadja — Visuels Instagram",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/ilan/ilan-auxerre.jpg",
+       "alt": "Ilan Djadja — déclinaison 1",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/ilan/ilan-dijon-asptt.jpg",
+       "alt": "Ilan Djadja — déclinaison 2",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/p27.jpg",
+       "alt": "Ilan Djadja — déclinaison 3",
+       "w": 1400,
+       "h": 2482,
+       "ar": null
+      },
+      {
+       "src": "/projects/ilan/ilan-saintpriest.jpg",
+       "alt": "Ilan Djadja — déclinaison 4",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/ilan/ilan-metz.jpg",
+       "alt": "Ilan Djadja — déclinaison 5",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    },
+    "uefa-youth-league": {
+     "slug": "uefa-youth-league",
+     "cat": "visuels-instagram",
+     "tag": "Visuels Instagram",
+     "title": "UEFA Youth League",
+     "desc": "Tom Mabon, gardien de l’équipe des jeunes du FC Nantes, m’a fait confiance pour ses visuels de matchs durant leur parcours historique en coupe d’Europe, tout comme ses coéquipiers Louis Leroux et Mathis Philippe. Pour chacun, j’ai cherché des visuels différents, avec des techniques et thématiques variées.",
+     "year": "2024",
+     "layout": "grid",
+     "images": [
+      {
+       "src": "/projects/p25.jpg",
+       "alt": "UEFA Youth League — Visuels Instagram",
+       "w": 1400,
+       "h": 2485,
+       "ar": null
+      },
+      {
+       "src": "/projects/youth/youth-olympiakos.jpg",
+       "alt": "UEFA Youth League — déclinaison 1",
+       "w": 1080,
+       "h": 1920,
+       "ar": null
+      },
+      {
+       "src": "/projects/youth/youth-finale.jpg",
+       "alt": "UEFA Youth League — déclinaison 2",
+       "w": 962,
+       "h": 1726,
+       "ar": null
+      },
+      {
+       "src": "/projects/youth/youth-eiffel.jpg",
+       "alt": "UEFA Youth League — déclinaison 3",
+       "w": 968,
+       "h": 1728,
+       "ar": null
+      }
+     ],
+     "cols": "2"
+    }
+   }
+  }
+ }
+}

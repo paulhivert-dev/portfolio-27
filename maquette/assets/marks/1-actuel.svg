@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.75 -5.75 749.50 143.50" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="ph-metal" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="132">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#f1f6fb"/>
+      <stop offset="78%" stop-color="#cfdce9"/>
+      <stop offset="100%" stop-color="#b4c6d8"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#ph-metal)" stroke-width="11.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M 5.75 132.0 L 5.75 0 M 5.75 50.0 A 37.25 37.25 0 1 1 80.25 50.0 A 37.25 37.25 0 1 1 5.75 50.0" transform="translate(0.00 0.00)"/>
+    <path d="M 80.25 100.0 L 80.25 0 M 5.75 50.0 A 37.25 37.25 0 1 1 80.25 50.0 A 37.25 37.25 0 1 1 5.75 50.0" transform="translate(93.00 0.00)"/>
+    <path d="M 5.75 0 L 5.75 57.0 A 37.25 37.25 0 0 0 80.25 57.0 L 80.25 0" transform="translate(186.00 0.00)"/>
+    <path d="M 5.75 0 L 5.75 100.0" transform="translate(279.00 0.00)"/>
+    <path d="M 5.75 0 L 5.75 100.0 M 5.75 71.25 A 37.25 37.25 0 0 1 80.25 71.25 L 80.25 100.0" transform="translate(331.50 0.00)"/>
+    <path d="M 5.75 0 L 5.75 100.0" transform="translate(424.50 0.00)"/>
+    <path d="M 5.75 0 L 40.0 100.0 L 74.25 0" transform="translate(443.00 0.00)"/>
+    <path d="M 5.75 50.0 L 80.25 50.0 M 80.25 50.0 A 37.25 37.25 0 1 0 69.34 76.34" transform="translate(530.00 0.00)"/>
+    <path d="M 5.75 100.0 L 5.75 0 M 5.75 42.0 A 44.50000000000001 44.50000000000001 0 0 1 50.25000000000001 5.75" transform="translate(623.00 0.00)"/>
+    <path d="M 26.0 0 L 26.0 100.0 M 0 30.0 L 52.0 30.0" transform="translate(686.00 0.00)"/>
+  </g>
+</svg>

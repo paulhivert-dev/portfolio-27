@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Le e</title>
+<style>html{background:#070a0c}body{margin:0;padding:3rem;color:#e9edf0;font-family:system-ui;
+background:radial-gradient(120% 90% at 62% 14%,#27323b 0%,#19222a 34%,#0f151a 62%,#080b0e 100%)}
+p{font-size:.56rem;letter-spacing:.26em;text-transform:uppercase;color:#7d8c99;margin:0 0 .8rem}
+.m{width:min(100%,30rem);margin-bottom:2.5rem}.w{width:min(100%,44rem)}
+svg{width:100%;height:auto;display:block;filter:drop-shadow(0 2px 18px rgba(0,0,0,.5))}</style></head><body>
+<p>Le e en grand</p><div class="m" id="z"></div>
+<p>Le mot entier</p><div class="w" id="w"></div>
+<script>
+fetch('assets/marks/e-zoom.svg').then(r=>r.text()).then(t=>z.innerHTML=t.replace(/ph-metal/g,'gz'));
+fetch('assets/wordmark.svg').then(r=>r.text()).then(t=>w.innerHTML=t.replace(/ph-metal/g,'gw'));
+</script></body></html>

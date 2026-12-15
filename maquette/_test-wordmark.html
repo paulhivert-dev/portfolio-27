@@ -1,0 +1,24 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Lettrage — approche</title>
+<style>
+html{background:#070a0c}
+body{margin:0;padding:2.5rem 2.5rem 5rem;color:#e9edf0;font-family:system-ui,sans-serif;
+  background:radial-gradient(120% 90% at 62% 14%,#27323b 0%,#19222a 34%,#0f151a 62%,#080b0e 100%)}
+h1{font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:#9fb0bd;font-weight:400;margin:0 0 2.2rem}
+.v{margin:0 0 2.4rem}
+.lab{font-size:.56rem;letter-spacing:.26em;text-transform:uppercase;color:#7d8c99;margin:0 0 .7rem}
+.mark{width:min(100%,46rem)}
+.mark svg{width:100%;height:auto;display:block;filter:drop-shadow(0 2px 18px rgba(0,0,0,.5))}
+</style></head><body>
+<h1>« paul » — réglage de l'approche, graisse conservée</h1>
+<div class="v"><p class="lab">6a — gras, approche 0 (actuel)</p><div class="mark" data-src="6a"></div></div>
+<div class="v"><p class="lab">6b — gras, approche 5</p><div class="mark" data-src="6b"></div></div>
+<div class="v"><p class="lab">6c — gras, approche 9</p><div class="mark" data-src="6c"></div></div>
+<div class="v"><p class="lab">6d — un peu moins gras, approche 9</p><div class="mark" data-src="6d"></div></div>
+<div class="v"><p class="lab">6e — un peu moins gras, approche 13</p><div class="mark" data-src="6e"></div></div>
+<script>
+document.querySelectorAll('.mark').forEach(el=>{
+  fetch('assets/marks/'+el.dataset.src+'.svg').then(r=>r.text()).then(t=>{
+    el.innerHTML=t.replace(/ph-metal/g,'g-'+el.dataset.src);});
+});
+</script>
+</body></html>

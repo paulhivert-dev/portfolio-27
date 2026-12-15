@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Hivert — piste 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300&family=Outfit:wght@200;300&family=Poppins:wght@200&family=Comfortaa:wght@300&family=Sora:wght@200&family=Jost:wght@200;300;400&family=Questrial&family=Michroma&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette relevée sur la référence : bleu-charbon brumeux + champagne métallique */
+  --bg:#0e1317;
+  --bg-deep:#070a0c;
+  --fog:#9fb0bd;          /* brume bleutée */
+  --fg:#e9edf0;
+  --muted:#8b98a3;
+  --champagne:#d9c2a0;
+  --border:#232c33;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --f-display:"Unbounded",sans-serif;
+  --f-body:"Jost","Helvetica Neue",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg-deep)}
+body{margin:0;color:var(--fg);font-family:var(--f-body);font-weight:300;-webkit-font-smoothing:antialiased}
+
+/* ---------- Fond : brume + volute floue, façon référence ---------- */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:
+  radial-gradient(120% 90% at 62% 18%, #27323b 0%, #19222a 34%, #0f151a 62%, #080b0e 100%)}
+.bg .fog{position:absolute;inset:-20%;filter:blur(70px);opacity:.85;
+  background:
+    radial-gradient(38% 46% at 66% 24%, rgba(203,221,233,.42) 0%, rgba(150,175,194,.16) 45%, transparent 72%),
+    radial-gradient(30% 34% at 36% 62%, rgba(132,158,178,.20) 0%, transparent 70%);}
+/* volute : grande ellipse floue inclinée, comme le tissu en flou de mouvement */
+.bg .swirl{position:absolute;left:50%;top:52%;width:130vmin;height:62vmin;transform:translate(-50%,-50%) rotate(-14deg);
+  border-radius:50%;filter:blur(46px);opacity:.5;
+  background:
+    radial-gradient(closest-side, rgba(226,236,243,.30), rgba(160,186,204,.12) 55%, transparent 78%),
+    radial-gradient(closest-side at 30% 60%, rgba(120,150,172,.22), transparent 70%);}
+.bg .vignette{position:absolute;inset:0;background:radial-gradient(120% 95% at 55% 40%, transparent 48%, rgba(4,6,8,.78) 100%)}
+.bg .grain{position:absolute;inset:0;background-image:var(--grain);background-size:200px 200px;opacity:.14}
+
+/* ---------- Header ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;
+  padding:1.6rem clamp(1.5rem,4vw,3.5rem)}
+.brand{font-family:var(--f-display);font-weight:300;font-size:.8rem;letter-spacing:.12em;color:var(--fg);text-decoration:none}
+nav{display:flex;gap:clamp(1rem,2.2vw,2.2rem)}
+nav a{font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .3s}
+nav a:hover{color:var(--champagne)}
+@media(max-width:780px){nav{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:7rem clamp(1.5rem,5vw,4rem) 5rem;text-align:center;position:relative}
+.kicker{margin:0 0 2.4rem;font-size:.62rem;letter-spacing:.62em;text-transform:uppercase;color:var(--fog);opacity:.75}
+h1{margin:0;font-family:var(--f-display);font-weight:200;line-height:1.05;
+  font-size:clamp(2.4rem,9.4vw,7rem);letter-spacing:.01em;
+  /* métal champagne : dégradé clippé sur le texte + ombre portée douce */
+  background:linear-gradient(176deg,#fbf3e6 2%,#e3cfae 26%,#b99a73 52%,#f3e6d2 68%,#c7a983 86%,#8f7452 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 18px rgba(0,0,0,.55)) drop-shadow(0 0 42px rgba(214,190,152,.14));}
+.rule{width:min(46rem,80%);height:1px;margin:3.2rem 0 2.2rem;background:linear-gradient(90deg,transparent,rgba(190,206,218,.35),transparent)}
+.sub{margin:0;font-size:.64rem;letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
+.lede{max-width:34rem;margin:2.6rem auto 0;font-size:.72rem;line-height:2.1;letter-spacing:.16em;text-transform:uppercase;color:rgba(155,170,182,.72)}
+.scroll{position:absolute;bottom:2.4rem;left:50%;transform:translateX(-50%);font-size:.58rem;letter-spacing:.4em;
+  text-transform:uppercase;color:var(--muted);text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.scroll i{display:block;width:1px;height:2.6rem;background:linear-gradient(180deg,rgba(180,196,208,.6),transparent)}
+
+@media(prefers-reduced-motion:no-preference){
+  .reveal{animation:up 1.4s cubic-bezier(.16,1,.3,1) both}
+  .reveal.d1{animation-delay:.1s}.reveal.d2{animation-delay:.25s}.reveal.d3{animation-delay:.4s}.reveal.d4{animation-delay:.55s}
+  @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="fog"></div><div class="swirl"></div><div class="vignette"></div><div class="grain"></div>
+</div>
+
+<header>
+  <a class="brand" href="#">paul hivert</a>
+  <nav>
+    <a href="#">Logos</a><a href="#">Affiches</a><a href="#">Motion</a><a href="#">Instagram</a><a href="#">Photo</a><a href="#">Prints</a><a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="kicker reveal d1">Portfolio — 2026</p>
+  <h1 class="reveal d2">paul hivert</h1>
+  <div class="rule reveal d3"></div>
+  <p class="sub reveal d3">Directeur artistique &nbsp;·&nbsp; Chef de projets</p>
+  <p class="lede reveal d4">Identités, affiches, motion design et photographie. Je construis des images qui tiennent debout toutes seules.</p>
+  <a class="scroll reveal d4" href="#"><i></i>Découvrir</a>
+</section>
+<script>
+  // ?f=1..8 pour essayer chaque typo dans le contexte du hero
+  const FONTS = [null,
+    ['Unbounded',200,'.01em'], ['Outfit',200,'.05em'], ['Poppins',200,'.05em'], ['Comfortaa',300,'.03em'],
+    ['Sora',200,'.05em'], ['Jost',200,'.1em'], ['Questrial',400,'.06em'], ['Michroma',400,'.01em']];
+  const n = +new URLSearchParams(location.search).get('f');
+  if (FONTS[n]) {
+    const [fam, w, ls] = FONTS[n];
+    const h1 = document.querySelector('h1');
+    h1.style.fontFamily = fam; h1.style.fontWeight = w; h1.style.letterSpacing = ls;
+    if (fam === 'Michroma') h1.style.fontSize = 'clamp(1.8rem,6.6vw,5rem)';
+    document.querySelector('.brand').style.fontFamily = fam;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+/* ===========================================================================
+   DA « brume » — bleu-charbon désaturé, lumière diffuse, lettrage géométrique.
+   La typo d'affichage est Hivert Geo, dessinée pour le site (typeface.py).
+   =========================================================================== */
+
+@font-face {
+  font-family: "Hivert Geo";
+  src: url(../fonts/HivertGeo.ttf) format("truetype");
+  font-display: swap;
+}
+
+:root {
+  /* DA « Daydreaming » : ciel turquoise grainé, lettrage crème doré.
+     Couleurs relevées sur le visuel de Paul. */
+  --bg: #6f9ea6;      /* la valeur moyenne du ciel */
+  --bg-deep: #2d7f8d; /* le bas du dégradé, plus saturé */
+  --sky: #9db5b9;             /* le haut, laiteux */
+  --cloud: #cfdcdb;
+  --fg: #fdf1dc;      /* blanc chaud */
+  --muted: #cfdedd;           /* turquoise très pâle */
+  --fog: #e3eceb;
+  --line: rgba(250, 206, 136, 0.26);
+  --card: #5e939c;
+  --accent: #facd88;          /* le doré du lettrage */
+
+  /* Lettrage : doré légèrement dégradé, comme sur le visuel */
+  --metal: linear-gradient(
+    180deg,
+    #ffeec9 0%,
+    #facd88 48%,
+    #eeb96a 82%,
+    #d9a257 100%
+  );
+  --metal-glow: rgba(250, 205, 136, 0.24);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --f-display: "Hivert Geo", "Helvetica Neue", sans-serif;
+  --f-body: "Jost", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box }
+html { background: var(--bg-deep); scroll-behavior: smooth }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  color: var(--fg); font-family: var(--f-body); font-weight: 300;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none }
+img { display: block; max-width: 100% }
+button { font: inherit; color: inherit }
+::selection { background: var(--accent); color: var(--bg-deep) }
+
+/* ---------- Fond : brume, volute, grain ---------- */
+.site-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  /* le dégradé relevé bande par bande sur le visuel : laiteux en haut,
+     franchement turquoise en bas */
+  background: linear-gradient(
+    180deg,
+    #a0b7ba 0%,
+    #9db5b9 24%,
+    #9ab3b7 40%,
+    #93b1b5 60%,
+    #7aa7ae 80%,
+    #4a95a0 92%,
+    #2d7f8d 100%
+  );
+}
+/* voiles clairs, comme les nuées du visuel */
+.site-bg .fog {
+  position: absolute;
+  inset: -20%;
+  filter: blur(90px);
+  opacity: 0.7;
+  background:
+    radial-gradient(42% 40% at 24% 22%, rgba(236, 244, 242, 0.65) 0%, transparent 70%),
+    radial-gradient(36% 32% at 78% 54%, rgba(214, 232, 231, 0.4) 0%, transparent 72%);
+}
+.site-bg .swirl {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  width: 150vmin;
+  height: 70vmin;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.4;
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.3), transparent 76%);
+}
+.site-bg .vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(130% 105% at 50% 36%, transparent 52%, rgba(16, 78, 90, 0.5) 100%);
+}
+/* le visuel est très grainé : c'est sa matière, on la rend franche */
+.site-bg .grain {
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  background-size: 180px 180px;
+  opacity: 0.17;
+}
+
+/* ---------- Décor d'arrivée et volets ----------
+   La couverture est servie sans sa fenêtre (cover-nowindow) ; la fenêtre est
+   reconstituée en trois pièces découpées dans le visuel : l'ouverture avec le
+   personnage, et les deux battants, qui se referment au défilement.
+
+   Le cadre .frame reproduit à la main le cadrage « cover » : les pièces sont
+   positionnées en pourcentage de l'image, donc elles restent calées dessus quelle
+   que soit la forme de l'écran. --shut va de 0 (ouverts) à 1 (fermés). */
+.hero-decor {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: var(--decor, 1);
+  transition: opacity 0.12s linear;
+  will-change: opacity;
+  background: #7ba6ac;
+  transform: translate3d(0, calc(var(--rise, 0) * -16vh), 0);
+}
+.hero-decor .frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: max(100vw, calc(100svh * 3600 / 1472));
+  height: max(100svh, calc(100vw * 1472 / 3600));
+}
+/* en portrait, l'image entière plutôt qu'un cadrage qui couperait le titre */
+@media (max-aspect-ratio: 1 / 1) {
+  .hero-decor .frame {
+    width: 100vw;
+    height: 100svh;
+    width: calc(100svh * 3600 / 1472);
+  }
+}
+.hero-decor .frame > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill }
+.hero-decor .veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(130% 100% at 50% 45%, transparent 58%, rgba(20, 60, 118, 0.42) 100%);
+}
+.hero-decor .grain {
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  background-size: 200px 200px;
+  opacity: 0.12;
+  mix-blend-mode: overlay;
+}
+
+/* Le hero de l'accueil laisse parler la couverture : son texte reste dans le
+   code pour les moteurs et les lecteurs d'écran, mais n'est pas affiché. */
+.hero--decor .hero-reveal {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Primitives ---------- */
+.wrap { width: min(78rem, 100% - clamp(2.5rem, 8vw, 7rem)); margin-inline: auto }
+.display { font-family: var(--f-display); font-weight: 400; letter-spacing: -.01em; line-height: 1.05;
+  background-image: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 18px rgba(0,0,0,.5)) drop-shadow(0 0 34px rgba(196,220,245,.2)) }
+.eyebrow { display: flex; align-items: center; gap: 1rem; margin: 0 0 3.2rem;
+  font-size: .58rem; letter-spacing: .42em; text-transform: uppercase; color: var(--muted) }
+.eyebrow b { font-weight: 400; color: var(--accent) }
+.eyebrow i { flex: 1; height: 1px; background: var(--line); font-style: normal }
+section { padding-block: clamp(6rem, 13vh, 10rem); position: relative }
+
+/* ---------- Header : rien au repos, voile flou au défilement ---------- */
+.site-header { position: sticky; top: 0; z-index: 50 }
+.site-header::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: -3rem;
+  pointer-events: none; opacity: 0; transition: opacity .6s ease;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  background: linear-gradient(to bottom, rgba(26,92,104,.72) 0%, rgba(26,92,104,.42) 45%, rgba(26,92,104,0) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 40%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 40%, transparent 100%) }
+.site-header.is-scrolled::before { opacity: 1 }
+.site-header .bar { position: relative; z-index: 1; display: flex; align-items: center;
+  justify-content: space-between; gap: 1.5rem; padding-block: 1.1rem }
+.brand { font-family: var(--f-display); font-size: 1rem; letter-spacing: -.01em; color: var(--fg);
+  transition: color .3s }
+.brand:hover { color: var(--accent) }
+.site-header nav { display: none; gap: clamp(.9rem, 2vw, 2rem) }
+.site-header nav a { font-size: .62rem; letter-spacing: .26em; text-transform: uppercase;
+  white-space: nowrap; color: var(--muted); transition: color .3s }
+.site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--accent) }
+@media (min-width: 900px) { .site-header nav { display: flex } }
+.burger { display: flex; width: 2.4rem; height: 2.4rem; align-items: center; justify-content: center;
+  background: none; border: 0; color: var(--fg); cursor: pointer; padding: 0 }
+.burger span { display: block; width: 1.4rem; height: 9px; position: relative }
+.burger i { position: absolute; left: 0; width: 100%; height: 1px; background: currentColor;
+  transition: transform .3s, opacity .25s, top .3s }
+.burger i:nth-child(1) { top: 0 } .burger i:nth-child(2) { top: 8px }
+.burger[aria-expanded="true"] i:nth-child(1) { top: 4px; transform: rotate(45deg) }
+.burger[aria-expanded="true"] i:nth-child(2) { top: 4px; transform: rotate(-45deg) }
+@media (min-width: 900px) { .burger { display: none } }
+.mobile-menu { position: fixed; inset: 0; z-index: 60; background: rgba(8,11,14,.97);
+  backdrop-filter: blur(8px); display: flex; flex-direction: column; justify-content: center;
+  gap: 1.4rem; padding: 5rem clamp(1.5rem, 6vw, 3rem) }
+.mobile-menu[hidden] { display: none }
+.mobile-menu a { font-family: var(--f-display); font-size: 1.6rem; color: var(--fg) }
+.mobile-menu a:hover { color: var(--accent) }
+body.menu-open { overflow: hidden }
+
+/* ---------- Hero ---------- */
+.hero { min-height: 100svh; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 7rem clamp(1.5rem, 5vw, 4rem) 6rem; text-align: center; position: relative }
+.hero .kicker { margin: 0 0 clamp(2rem, 5vh, 3.5rem); font-size: .6rem; letter-spacing: .62em;
+  text-transform: uppercase; color: var(--fog); opacity: .75 }
+.hero h1 { margin: 0; font-size: clamp(2.6rem, 10.5vw, 8rem) }
+.hero .rule { width: min(46rem, 80%); height: 1px; margin: clamp(2rem, 5vh, 3rem) 0 2.1rem;
+  background: linear-gradient(90deg, transparent, rgba(190,206,218,.35), transparent) }
+.hero .sub { margin: 0; font-size: .64rem; letter-spacing: .42em; text-transform: uppercase; color: var(--muted) }
+.scroll { position: absolute; bottom: 2.2rem; left: 50%; transform: translateX(-50%); font-size: .56rem;
+  letter-spacing: .4em; text-transform: uppercase; color: var(--muted); display: flex;
+  flex-direction: column; align-items: center; gap: .8rem }
+.scroll i { display: block; width: 1px; height: 2.4rem;
+  background: linear-gradient(180deg, rgba(180,196,208,.6), transparent) }
+
+/* ---------- À propos ---------- */
+.about { display: grid; grid-template-columns: 1fr; gap: clamp(2.5rem, 5vw, 4.5rem); align-items: start }
+@media (min-width: 900px) { .about { grid-template-columns: .8fr 1fr } }
+.portrait { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--card);
+  border: 1px solid var(--line) }
+.portrait img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.35) contrast(1.06) brightness(.95) }
+.portrait::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(14,19,23,0) 45%, rgba(10,14,18,.75) 100%),
+              radial-gradient(70% 60% at 70% 10%, rgba(190,214,230,.16), transparent 70%) }
+.about h2 { margin: 0; font-size: clamp(1.8rem, 4.4vw, 3rem) }
+.about .roles { margin: 1.2rem 0 0; font-size: .6rem; letter-spacing: .38em; text-transform: uppercase; color: var(--accent) }
+.about .txt { margin: 2.4rem 0 0; display: flex; flex-direction: column; gap: 1.2rem }
+.about .txt p { margin: 0; max-width: 38rem; font-size: .9rem; line-height: 1.95; color: rgba(200,210,218,.76) }
+.label { margin: 3.4rem 0 1.2rem; font-size: .58rem; letter-spacing: .4em; text-transform: uppercase; color: var(--muted) }
+.soft { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem }
+.soft button { cursor: pointer; background: none; color: rgba(222,230,236,.85); border: 1px solid var(--line);
+  border-radius: 999px; padding: .45rem 1.05rem; font-size: .72rem; letter-spacing: .1em;
+  transition: border-color .3s, color .3s, background .3s }
+.soft button:hover, .soft button[aria-expanded="true"] { border-color: rgba(207,220,234,.5);
+  color: var(--accent); background: rgba(207,220,234,.06) }
+.soft .pct { display: none; margin-left: .5rem; color: var(--accent); font-size: .64rem; letter-spacing: .12em }
+.soft button[aria-expanded="true"] .pct { display: inline }
+.soft .bar { display: none; height: 1px; margin-top: .5rem; background: rgba(159,176,189,.25) }
+.soft button[aria-expanded="true"] .bar { display: block }
+.soft button[aria-expanded="true"] .bar::after { content: ""; display: block; height: 100%;
+  width: var(--lvl); background: var(--accent); animation: grow .7s cubic-bezier(.16,1,.3,1) both }
+@keyframes grow { from { width: 0 } to { width: var(--lvl) } }
+.skills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; column-gap: 1.6rem; row-gap: .6rem }
+.skills li { font-size: .76rem; letter-spacing: .08em; color: rgba(200,210,218,.76) }
+
+/* ---------- Tuiles de catégories ---------- */
+.grid { display: grid; grid-template-columns: 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line) }
+@media (min-width: 680px) { .grid { grid-template-columns: repeat(2, 1fr) } }
+@media (min-width: 1040px) { .grid { grid-template-columns: repeat(3, 1fr) } }
+.grid--5 { grid-template-columns: repeat(2, 1fr) }
+@media (min-width: 1024px) { .grid--5 { grid-template-columns: repeat(5, 1fr) } }
+.grid--5 .tile:last-child { grid-column: span 2 }
+@media (min-width: 1024px) { .grid--5 .tile { aspect-ratio: 2/3 } .grid--5 .tile:last-child { grid-column: auto } }
+.tile { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--card);
+  display: flex; flex-direction: column; justify-content: flex-end; padding: 1.5rem }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .7;
+  filter: saturate(.45) brightness(.62) contrast(1.05); transform: scale(1.02);
+  transition: transform 1.1s cubic-bezier(.16,1,.3,1), filter .9s, opacity .9s }
+.tile:hover img { opacity: 1; filter: saturate(1) brightness(.9); transform: scale(1.07) }
+.tile .veil { position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(16,78,90,.2) 0%, rgba(16,78,90,.5) 52%, rgba(12,60,70,.9) 100%) }
+.tile > * { position: relative; z-index: 1 }
+.tile .num { position: absolute; right: 1.5rem; top: 1.5rem; z-index: 1; font-size: .58rem;
+  letter-spacing: .2em; color: var(--accent); opacity: .8 }
+.tile .name { font-family: var(--f-display); font-size: 1.3rem; letter-spacing: -.01em;
+  background-image: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 14px rgba(0,0,0,.5)); transition: filter .3s }
+.tile:hover .name { filter: drop-shadow(0 2px 14px rgba(0,0,0,.5)) brightness(1.2) }
+.tile .see { margin-top: .6rem; display: flex; align-items: center; gap: .65rem; font-size: .56rem;
+  letter-spacing: .34em; text-transform: uppercase; color: var(--muted); transition: color .3s }
+.tile .see i { display: block; width: 1.5rem; height: 1px; background: currentColor; transition: width .5s }
+.tile:hover .see { color: var(--fg) } .tile:hover .see i { width: 2.75rem }
+
+/* ---------- CTA ---------- */
+.cta { text-align: center }
+.cta h2 { margin: 0 auto; max-width: 22ch; font-size: clamp(1.7rem, 4.6vw, 3.2rem) }
+.cta p { margin: 1.8rem auto 0; max-width: 34rem; font-size: .78rem; line-height: 2;
+  letter-spacing: .12em; text-transform: uppercase; color: rgba(155,170,182,.7) }
+.btn { display: inline-flex; align-items: center; gap: .9rem; margin-top: 2.8rem; padding: .95rem 2.1rem;
+  border: 1px solid rgba(207,220,234,.4); border-radius: 999px; color: var(--accent);
+  font-size: .62rem; letter-spacing: .34em; text-transform: uppercase;
+  transition: background .35s, border-color .35s, color .35s }
+.btn:hover { background: rgba(207,220,234,.1); border-color: rgba(207,220,234,.75); color: var(--fg) }
+
+/* ---------- Pied de page ---------- */
+footer { margin-top: auto; padding-block: clamp(5rem, 11vh, 8rem) 3rem }
+footer h2 { margin: 0; font-size: clamp(2rem, 7vw, 4.6rem) }
+.coord { display: flex; flex-wrap: wrap; gap: .6rem 3rem; margin: 2.4rem 0 4rem }
+.coord a { font-size: .86rem; letter-spacing: .1em; color: rgba(200,210,218,.8); transition: color .3s }
+.coord a:hover { color: var(--accent) }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-top: 1.8rem;
+  border-top: 1px solid var(--line); font-size: .56rem; letter-spacing: .26em;
+  text-transform: uppercase; color: rgba(139,152,163,.65) }
+
+/* ---------- Pages catégories et projets ---------- */
+main.page { padding-block: 5rem 0 }
+.back { font-size: .58rem; letter-spacing: .34em; text-transform: uppercase; color: var(--muted); transition: color .3s }
+.back:hover { color: var(--accent) }
+.cat-head { margin: 3.5rem 0 5rem }
+.cat-head h1 { margin: 2.4rem 0 0; font-size: clamp(2.2rem, 7vw, 4.8rem) }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 1.5rem; row-gap: 3.5rem }
+@media (min-width: 1040px) { .projects { grid-template-columns: repeat(3, 1fr) } }
+@media (min-width: 640px) {
+  .projects:has(a:hover) a:not(:hover) { opacity: .4; filter: blur(2px) }
+}
+.proj { display: block; transition: transform .3s ease-out, opacity .3s, filter .3s }
+@media (min-width: 640px) { .proj:hover { transform: translateY(-8px) } }
+.proj .cover { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--card);
+  border: 1px solid var(--line); transition: border-color .3s, box-shadow .3s }
+@media (min-width: 640px) { .proj:hover .cover { border-color: rgba(207,220,234,.45);
+  box-shadow: 0 30px 60px -15px rgba(0,0,0,.7) } }
+.proj .cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  transition: transform .7s ease-out }
+@media (min-width: 640px) { .proj:hover .cover img { transform: scale(1.05) } }
+.tag { position: absolute; left: 1rem; top: 1rem; border: 1px solid rgba(159,176,189,.3);
+  background: rgba(14,19,23,.6); backdrop-filter: blur(10px); padding: .3rem .75rem;
+  font-size: .56rem; letter-spacing: .24em; text-transform: uppercase; color: rgba(233,237,240,.9) }
+.proj h2 { margin: 1.3rem 0 0; font-family: var(--f-display); font-size: 1.15rem; letter-spacing: -.01em;
+  background-image: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent;
+  transition: filter .3s }
+.proj:hover h2 { filter: brightness(1.2) }
+.proj .desc { margin: .7rem 0 0; max-width: 20rem; font-size: .78rem; line-height: 1.8; color: var(--muted);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+
+.detail { margin-top: 2.5rem; display: grid; grid-template-columns: 1fr; gap: 3rem }
+@media (min-width: 1024px) { .detail { grid-template-columns: .85fr 1.15fr; gap: 4rem }
+  .detail .side { position: sticky; top: 6rem; align-self: start } }
+.detail .kind { margin: 0; font-size: .58rem; letter-spacing: .4em; text-transform: uppercase; color: var(--accent) }
+.detail h1 { margin: 1.5rem 0 0; font-size: clamp(1.9rem, 5vw, 3.6rem) }
+.detail .desc { margin: 1.8rem 0 0; max-width: 28rem; font-size: .9rem; line-height: 1.95; color: rgba(200,210,218,.76) }
+.detail dl { margin: 3rem 0 0; display: flex; flex-direction: column; gap: .8rem }
+.detail dl div { display: flex; gap: 1rem }
+.detail dt { width: 6rem; flex-shrink: 0; font-size: .56rem; letter-spacing: .28em;
+  text-transform: uppercase; color: var(--accent) }
+.detail dd { margin: 0; font-size: .8rem; letter-spacing: .06em; color: rgba(233,237,240,.8) }
+.gallery { display: grid; grid-template-columns: 1fr; align-items: start; gap: 1rem }
+@media (min-width: 640px) { .gallery { gap: 1.25rem } }
+.gallery--2 { grid-template-columns: repeat(2, 1fr) }
+.gallery--photo3, .gallery--photo4 { grid-template-columns: repeat(2, 1fr) }
+@media (min-width: 1024px) { .gallery--photo3 { grid-template-columns: repeat(3, 1fr) }
+  .gallery--photo4 { grid-template-columns: repeat(4, 1fr) } }
+.gallery figure { margin: 0; position: relative; transition: opacity .35s, filter .35s }
+.gallery figure button { display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in;
+  overflow: hidden; background: var(--card) }
+.gallery figure button img { width: 100%; height: auto }
+.gallery--photo3 figure button, .gallery--photo4 figure button { position: relative;
+  transition: transform .4s cubic-bezier(.16,1,.3,1) }
+.gallery--photo3 figure button img, .gallery--photo4 figure button img { position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover }
+@media (min-width: 640px) {
+  .gallery:has(button:hover) figure:not(:hover) { opacity: .4; filter: blur(2px) }
+  .gallery--photo3 figure:hover, .gallery--photo4 figure:hover { z-index: 2 }
+  .gallery--photo3 figure button:hover, .gallery--photo4 figure button:hover {
+    transform: scale(1.45); box-shadow: 0 40px 80px -15px rgba(0,0,0,.8) }
+}
+.pn { margin-top: 6rem; display: flex; align-items: stretch; justify-content: space-between; gap: 1.5rem;
+  border-top: 1px solid var(--line); padding-top: 2rem }
+.pn a { display: flex; max-width: 45%; flex-direction: column }
+.pn a.next { text-align: right }
+.pn .mono { font-size: .56rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted) }
+.pn strong { margin-top: .5rem; font-family: var(--f-display); font-weight: 400; font-size: 1rem;
+  letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  background-image: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent;
+  transition: filter .3s }
+.pn a:hover strong { filter: brightness(1.2) }
+.others { margin-top: 8rem; padding-top: 3.5rem }
+
+/* ---------- Visionneuse ---------- */
+.lightbox { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center;
+  background: rgba(14,66,76,.94); backdrop-filter: blur(10px); padding: 1rem; animation: fade .2s both }
+.lightbox img { position: relative; z-index: 1; max-width: min(100%, 90vw); max-height: 86vh;
+  width: auto; height: auto; box-shadow: 0 40px 80px rgba(0,0,0,.8) }
+.lightbox button { position: absolute; background: rgba(255,255,255,.08); border: 0; color: #fff;
+  cursor: pointer; font-size: 1.4rem; width: 2.8rem; height: 2.8rem; border-radius: 999px;
+  transition: background .25s }
+.lightbox button:hover { background: rgba(255,255,255,.18) }
+.lightbox .lb-close { top: 1rem; right: 1rem }
+.lightbox .lb-prev { left: .9rem; top: 50%; transform: translateY(-50%) }
+.lightbox .lb-next { right: .9rem; top: 50%; transform: translateY(-50%) }
+.lightbox .lb-count { position: absolute; bottom: 1.2rem; left: 50%; transform: translateX(-50%);
+  font-size: .6rem; letter-spacing: .3em; color: rgba(255,255,255,.6) }
+body.lb-open { overflow: hidden }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+
+/* ---------- Apparitions ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translateY(20px);
+    transition: opacity 1.1s cubic-bezier(.16,1,.3,1), transform 1.1s cubic-bezier(.16,1,.3,1) }
+  .reveal.in { opacity: 1; transform: none }
+}
+
+/* L'accueil montre la couverture : le titre reste dans le code pour les moteurs
+   et les lecteurs d'écran, mais n'est pas affiché. */
+.hero--decor .kicker, .hero--decor h1, .hero--decor .rule, .hero--decor .sub {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+

@@ -1,0 +1,1353 @@
+[
+ {
+  "url": "projet-cupidex.html",
+  "slug": "cupidex",
+  "cat": "web",
+  "tag": "Web & Apps",
+  "titre": "Site de lancement Cupidex",
+  "sous": "Une page d'attente pour faire monter l'envie avant la sortie de l'application",
+  "desc": [
+   "Cupidex est une application de rencontre qui transforme chaque rencontre en entrée d'une collection : une lettre par prénom, un badge qui évolue au fil de l'histoire. Avant la sortie sur les stores, il fallait une vitrine pour présenter le concept et recueillir les premiers inscrits."
+  ],
+  "meta": {
+   "Destiné à": "Cupidex",
+   "Réalisé par": "Frostbird",
+   "Date": "Juillet 2026"
+  },
+  "date": "Juillet 2026",
+  "logo": "/assets/img/clients/couleur/cupidex.webp",
+  "grad": "linear-gradient(135deg, #1f1168, #7655ca)",
+  "steps": [
+   [
+    "01",
+    "Comprendre",
+    "À qui parle l'application, ce qui la rend différente, et ce qu'un visiteur doit retenir en dix secondes."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Prolongement de la charte Cupidex : dégradés violet-rose, titres italiques très gras, logo cœur-flèche. Un ton direct, en tutoiement."
+   ],
+   [
+    "03",
+    "Développement",
+    "Une page statique unique, sans aucune dépendance : très légère, rapide à charger, simple à faire évoluer jusqu'au lancement."
+   ],
+   [
+    "04",
+    "Mise en ligne",
+    "Nom de domaine cupidex.fr, hébergement sur un serveur dédié en HTTPS, publication en un clic depuis GitHub."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/cx-1.webp",
+   "/assets/img/works/cx-2.webp",
+   "/assets/img/works/cx-mobile.webp"
+  ],
+  "site": "https://cupidex.fr",
+  "fond": "linear-gradient(135deg, #1f1168, #7655ca)"
+ },
+ {
+  "url": "projet-paulhivert.html",
+  "slug": "paulhivert",
+  "cat": "web",
+  "tag": "Web & Apps",
+  "titre": "Portfolio de Paul Hivert",
+  "sous": "Refonte du portfolio : du sombre au crème, l'éditorial plutôt que l'écrin",
+  "desc": [
+   "La première version du portfolio était un écrin sombre : bleu-charbon, grain, lettrage sur mesure. Elle montrait l'exigence graphique, mais elle enfermait les projets dans son ambiance au lieu de les laisser parler.",
+   "La refonte prend le parti inverse : un papier crème, une mise en page éditoriale, du noir et blanc partout sauf là où l'œil doit se poser. Le portrait ouvre la page sous un titre éclaté, et les vingt-six projets défilent sur un anneau où seule la carte au centre retrouve sa couleur."
+  ],
+  "meta": {
+   "Date": "Décembre 2026",
+   "Destiné à": "Paul Hivert",
+   "Réalisé par": "Paul Hivert",
+   "Version": "Refonte, 2ᵉ version"
+  },
+  "date": "Décembre 2026",
+  "logo": "/assets/img/clients/couleur/paulhivert.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Repartir du contenu",
+    "Vingt-six projets, quatre métiers. Inventaire des visuels et des logos de chaque marque avant de dessiner quoi que ce soit."
+   ],
+   [
+    "02",
+    "Le parti crème",
+    "Papier, encre, et rien d'autre. Le portrait et les visuels passent en noir et blanc : la couleur devient un signal, plus un décor."
+   ],
+   [
+    "03",
+    "L'anneau de projets",
+    "Un carrousel en perspective, pleine largeur, qui déborde de la page. Chaque carte porte le logo du client sur son fond de marque, et la désaturation ne laisse la couleur qu'au projet regardé."
+   ],
+   [
+    "04",
+    "Le détail",
+    "Sceau tournant sur deux arcs pour rester lisible, bandeau de logos clients en défilement continu, et une grille qui tient du téléphone au grand écran."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/paulhivert-v2/ph2-1-accueil.webp",
+   "/assets/img/works/paulhivert-v2/ph2-2-clients.webp",
+   "/assets/img/works/paulhivert-v2/ph2-3-projets.webp",
+   "/assets/img/works/paulhivert-v2/ph2-4-mobile.webp"
+  ],
+  "site": "https://www.paulhivert.com",
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-raffine.html",
+  "slug": "raffine",
+  "cat": "photo",
+  "tag": "Photographie",
+  "titre": "Raffiné",
+  "sous": "Capturer l'ambiance d'un restaurant premium, de la cuisine jusqu'à l'assiette",
+  "desc": [
+   "Raffiné est un restaurant premium qui cuisine de très bons produits dans un lieu visuellement superbe. Les photos devaient représenter le restaurant tel qu'il est et nourrir la belle image qu'il s'est construite."
+  ],
+  "meta": {
+   "Destiné à": "Raffiné",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/raffine.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Repérage",
+    "Visite du restaurant pendant le service pour repérer les lumières, les matières et les plats signatures."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Une image chaude et feutrée, fidèle au lieu : lumière basse, fonds sombres, reflets dorés."
+   ],
+   [
+    "03",
+    "Shooting",
+    "Une séance en plein service : plats, cocktails, cuisine et équipe, photographiés sur le vif."
+   ],
+   [
+    "04",
+    "Retouche & livraison",
+    "Sélection, étalonnage homogène de toute la série et exports pour le site, les réseaux et l'imprimé."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/raffine/p33.webp",
+   "/assets/img/works/raffine/raffine-01.webp",
+   "/assets/img/works/raffine/raffine-02.webp",
+   "/assets/img/works/raffine/raffine-03.webp",
+   "/assets/img/works/raffine/raffine-04.webp",
+   "/assets/img/works/raffine/raffine-05.webp",
+   "/assets/img/works/raffine/raffine-07.webp",
+   "/assets/img/works/raffine/raffine-08.webp",
+   "/assets/img/works/raffine/raffine-09.webp",
+   "/assets/img/works/raffine/raffine-10.webp",
+   "/assets/img/works/raffine/raffine-11.webp",
+   "/assets/img/works/raffine/raffine-12.webp",
+   "/assets/img/works/raffine/raffine-13.webp",
+   "/assets/img/works/raffine/raffine-14.webp",
+   "/assets/img/works/raffine/raffine-15.webp",
+   "/assets/img/works/raffine/raffine-16.webp",
+   "/assets/img/works/raffine/raffine-17.webp",
+   "/assets/img/works/raffine/raffine-18.webp",
+   "/assets/img/works/raffine/raffine-19.webp",
+   "/assets/img/works/raffine/raffine-20.webp",
+   "/assets/img/works/raffine/raffine-21.webp",
+   "/assets/img/works/raffine/raffine-22.webp",
+   "/assets/img/works/raffine/raffine-23.webp",
+   "/assets/img/works/raffine/raffine-24.webp",
+   "/assets/img/works/raffine/raffine-25.webp",
+   "/assets/img/works/raffine/raffine-26.webp",
+   "/assets/img/works/raffine/raffine-27.webp",
+   "/assets/img/works/raffine/raffine-28.webp",
+   "/assets/img/works/raffine/raffine-29.webp",
+   "/assets/img/works/raffine/raffine-30.webp",
+   "/assets/img/works/raffine/raffine-31.webp",
+   "/assets/img/works/raffine/raffine-32.webp",
+   "/assets/img/works/raffine/raffine-33.webp",
+   "/assets/img/works/raffine/raffine-34.webp",
+   "/assets/img/works/raffine/raffine-35.webp",
+   "/assets/img/works/raffine/raffine-37.webp"
+  ],
+  "fond": "#f1eee8",
+  "vignette": "/assets/img/works/raffine/raffine-12.webp"
+ },
+ {
+  "url": "projet-birdz.html",
+  "slug": "birdz",
+  "cat": "photo",
+  "tag": "Photographie",
+  "titre": "Birdz",
+  "sous": "Un shooting produit complet avant l'ouverture, pour les menus, les visuels et les réseaux",
+  "desc": [
+   "Avant son ouverture, Birdz avait besoin de photos de toute sa gamme de poulet façon Nashville pour ses menus, ses visuels et ses réseaux sociaux. Voici une partie des images réalisées lors du shooting."
+  ],
+  "meta": {
+   "Destiné à": "Birdz Hot Chicken",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/birdz.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Lister toute la gamme à photographier avant l'ouverture : tenders, burgers, sandwichs, accompagnements, menus."
+   ],
+   [
+    "02",
+    "Mise en scène",
+    "Un décor aux couleurs de la marque : carrelage blanc, packagings bleus, et le rouge du poulet Nashville en vedette."
+   ],
+   [
+    "03",
+    "Shooting produit",
+    "Chaque produit sous plusieurs angles, du plan d'ensemble au gros plan qui donne faim."
+   ],
+   [
+    "04",
+    "Retouche & livraison",
+    "Des images prêtes pour les menus, l'affichage en boutique et les réseaux sociaux."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/birdz/birdz-01.webp",
+   "/assets/img/works/birdz/birdz-02.webp",
+   "/assets/img/works/birdz/birdz-03.webp",
+   "/assets/img/works/birdz/birdz-04.webp",
+   "/assets/img/works/birdz/birdz-05.webp",
+   "/assets/img/works/birdz/birdz-06.webp",
+   "/assets/img/works/birdz/birdz-07.webp",
+   "/assets/img/works/birdz/birdz-08.webp",
+   "/assets/img/works/birdz/birdz-09.webp",
+   "/assets/img/works/birdz/birdz-11.webp",
+   "/assets/img/works/birdz/birdz-12.webp",
+   "/assets/img/works/birdz/birdz-13.webp",
+   "/assets/img/works/birdz/birdz-14.webp",
+   "/assets/img/works/birdz/birdz-15.webp",
+   "/assets/img/works/birdz/birdz-16.webp",
+   "/assets/img/works/birdz/p35.webp",
+   "/assets/img/works/birdz/coulisses.mp4"
+  ],
+  "fond": "#b3cad9",
+  "vignette": "/assets/img/works/birdz/birdz-04.webp",
+  "affiche_video": "/assets/img/works/birdz/coulisses-affiche.webp",
+  "legende_video": "L'envers du décor — la table de prises de vue"
+ },
+ {
+  "url": "projet-national.html",
+  "slug": "national",
+  "cat": "photo",
+  "tag": "Photographie",
+  "titre": "Championnat National",
+  "sous": "Photographier deux espoirs du football en bord de terrain, match après match",
+  "desc": [
+   "Aïman et Ilan jouent tous les deux en U19 National. Avec la possibilité de signer un contrat professionnel, leur image doit être soignée, et cela commence par la photographie en bord de terrain : on les photographie pendant leurs matchs, puis on traite les images pour leurs réseaux."
+  ],
+  "meta": {
+   "Destiné à": "Aïman & Ilan",
+   "Réalisé par": "Frostbird",
+   "Date": "2025 – 2026"
+  },
+  "date": "2025 – 2026",
+  "logo": "/assets/img/clients/couleur/national.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Comprendre l'enjeu : deux joueurs U19 National qui doivent soigner leur image avant un possible contrat pro."
+   ],
+   [
+    "02",
+    "Bord de terrain",
+    "Présence à leurs matchs pour capter l'action, les gestes techniques et les moments de concentration."
+   ],
+   [
+    "03",
+    "Sélection & retouche",
+    "Tri des meilleures images et retouche cohérente d'un match à l'autre, pour une image reconnaissable."
+   ],
+   [
+    "04",
+    "Diffusion",
+    "Des formats prêts pour leurs réseaux, livrés rapidement après chaque rencontre."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/national/national-01.webp",
+   "/assets/img/works/national/national-02.webp",
+   "/assets/img/works/national/national-03.webp",
+   "/assets/img/works/national/national-04.webp",
+   "/assets/img/works/national/national-05.webp",
+   "/assets/img/works/national/national-06.webp",
+   "/assets/img/works/national/national-07.webp",
+   "/assets/img/works/national/national-08.webp",
+   "/assets/img/works/national/national-09.webp",
+   "/assets/img/works/national/national-10.webp",
+   "/assets/img/works/national/national-11.webp",
+   "/assets/img/works/national/national-12.webp",
+   "/assets/img/works/national/national-13.webp",
+   "/assets/img/works/national/national-14.webp",
+   "/assets/img/works/national/national-15.webp",
+   "/assets/img/works/national/national-16.webp",
+   "/assets/img/works/national/national-17.webp",
+   "/assets/img/works/national/national-18.webp",
+   "/assets/img/works/national/national-19.webp",
+   "/assets/img/works/national/p31.webp"
+  ],
+  "fond": "#b3cdd9",
+  "vignette": "/assets/img/works/national/national-19.webp",
+  "vignette_pos": "center 26%"
+ },
+ {
+  "url": "projet-atlantic.html",
+  "slug": "atlantic",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Atlantic Bateaux Piriac",
+  "sous": "Remettre à neuf un logo vieux de quinze ans, sans perdre ce qui faisait son histoire",
+  "desc": [
+   "Atlantic Bateaux est une entreprise du nautisme installée à Piriac. Son logo avait quinze ans : il fallait le moderniser tout en gardant le dessin du bateau de l'ancienne version, repensé plus simplement et décliné sur plusieurs supports."
+  ],
+  "meta": {
+   "Destiné à": "Atlantic Bateaux",
+   "Réalisé par": "Frostbird",
+   "Date": "2024"
+  },
+  "date": "2024",
+  "logo": "/assets/img/clients/couleur/atlantic.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Comprendre l'histoire de l'entreprise et ce que l'ancien logo représentait pour elle."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Garder le bateau comme fil conducteur et chercher une forme plus épurée, lisible de loin."
+   ],
+   [
+    "03",
+    "Création",
+    "Un pictogramme net associé à un nom en capitales solides, pensé pour la signalétique."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Versions noir, blanc et argent pour tous les fonds et tous les supports."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/atlantic/ancien-logo.webp",
+   "/assets/img/works/atlantic/atlantic-argent-noir.webp",
+   "/assets/img/works/atlantic/atlantic-blanc-noir.webp",
+   "/assets/img/works/atlantic/atlantic-noir-argent.webp",
+   "/assets/img/works/atlantic/atlantic-noir-blanc.webp",
+   "/assets/img/works/atlantic/logo-atlantic-u.webp"
+  ],
+  "fond": "#f1eee8"
+ },
+ {
+  "url": "projet-spike.html",
+  "slug": "spike",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Spike",
+  "sous": "Une marque de football engagée, du logo à la campagne de lancement",
+  "desc": [
+   "Spike est une marque créée de toutes pièces pour un projet de fin d'études en design graphique : un équipementier sportif, centré sur le football, qui fabrique ses produits à partir de plastique recyclé. Le projet couvre toute la marque : le nom, le logo, l'identité visuelle, puis une campagne de lancement avec une affiche et un motion design."
+  ],
+  "meta": {
+   "Destiné à": "Spike (projet de fin d'études)",
+   "Réalisé par": "Frostbird",
+   "Date": "2021 – 2022"
+  },
+  "date": "2021 – 2022",
+  "logo": "/assets/img/clients/couleur/spike.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Positionnement",
+    "Un équipementier de football qui donne une seconde vie au plastique retrouvé dans l'océan."
+   ],
+   [
+    "02",
+    "Logo & identité",
+    "Un S en deux courbes qui se répondent : le mouvement du jeu et la boucle du recyclage."
+   ],
+   [
+    "03",
+    "Affiche",
+    "Une chaussure qui se noie, pour faire ressentir le poids du plastique et le sens de la marque."
+   ],
+   [
+    "04",
+    "Motion design",
+    "Un film qui suit la matière, d'une bouteille dans la mer jusqu'à la chaussure finie."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/spike/logo-spike-u.webp",
+   "/assets/img/works/spike/p13.webp",
+   "/assets/img/works/spike/spike-affiche.webp",
+   "/assets/img/works/spike/spike-blanc-noir.webp",
+   "/assets/img/works/spike/spike-blanc-vert.webp",
+   "/assets/img/works/spike/spike-mer.webp",
+   "/assets/img/works/spike/spike-mockup.webp",
+   "/assets/img/works/spike/spike-motion.mp4",
+   "/assets/img/works/spike/spike-vert-blanc.webp",
+   "/assets/img/works/spike/spike-warning.webp"
+  ],
+  "fond": "linear-gradient(150deg, #228c9f 0%, #1d6156 52%, #18442e 100%)",
+  "logo_carte": "/assets/img/clients/blanc/spike.webp",
+  "legende_video": "Le motion design — de la bouteille dans la mer à la chaussure finie"
+ },
+ {
+  "url": "projet-climatek.html",
+  "slug": "climatek",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Climatek Caraïbes",
+  "sous": "Une entreprise de climatisation en Guadeloupe : le soleil dehors, le frais dedans",
+  "desc": [
+   "Climatek Caraïbes installe et entretient des climatisations en Guadeloupe. Le logo raconte le métier en une image : en haut, le soleil des Antilles ; en bas, le flocon de la fraîcheur que la clim apporte. Entre les deux, une ligne d'horizon, comme le passage du dehors au dedans."
+  ],
+  "meta": {
+   "Destiné à": "Climatek Caraïbes",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/climatek.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Une entreprise locale qui doit inspirer confiance, et dire en un coup d'œil ce qu'elle fait."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Le soleil pour la Guadeloupe et la chaleur, le flocon pour le froid : le métier tient en deux signes."
+   ],
+   [
+    "03",
+    "Création",
+    "Les deux réunis dans un écusson ovale, au contour légèrement irrégulier, comme un tampon : un sceau de qualité."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Bleu nuit, rouge corail et blanc : quatre versions pour les camions, les tenues et les devis."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/climatek/climatek-corail-blanc.webp",
+   "/assets/img/works/climatek/climatek-corail.webp",
+   "/assets/img/works/climatek/climatek-marine-blanc.webp",
+   "/assets/img/works/climatek/climatek-marine.webp"
+  ],
+  "fond": "#090942"
+ },
+ {
+  "url": "projet-rooster.html",
+  "slug": "rooster",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Rooster",
+  "sous": "Une marque de poulet braisé qui assume un virage à 180 degrés",
+  "desc": [
+   "Rooster est une marque de restaurants de poulet braisé. L'objectif : une identité visuelle forte, qui sorte des codes classiques du poulet (les couleurs chaudes) et assume pleinement ce changement de direction."
+  ],
+  "meta": {
+   "Destiné à": "Rooster",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/rooster.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Repérer les codes du secteur, pour mieux s'en éloigner."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Un violet électrique à la place des rouges et des jaunes attendus."
+   ],
+   [
+    "03",
+    "Création",
+    "Un nom en capitales massives, avec un S en forme de flamme pour le braisé."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Logotype, pictogramme et versions ton sur ton pour tous les supports."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/rooster/logo-rooster-u.webp",
+   "/assets/img/works/rooster/rooster-icon-ton.webp",
+   "/assets/img/works/rooster/rooster-icon-violet.webp",
+   "/assets/img/works/rooster/rooster-word-blanc.webp",
+   "/assets/img/works/rooster/rooster-word-ton.webp",
+   "/assets/img/works/rooster/rooster-word-violet.webp"
+  ],
+  "fond": "#6a27ff",
+  "logo_carte": "/assets/img/clients/blanc/rooster.webp"
+ },
+ {
+  "url": "projet-happy-propaganda.html",
+  "slug": "happy-propaganda",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Happy Propaganda",
+  "sous": "L'identité d'une agence de communication, avec un œil et un cœur dedans",
+  "desc": [
+   "Happy Propaganda est une agence de communication qui voulait une identité visuelle forte et assumée. Sa demande tenait en une phrase : un œil, et un cœur dedans."
+  ],
+  "meta": {
+   "Destiné à": "Happy Propaganda",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/happy-propaganda.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Partir de l'image voulue par l'agence : un œil qui regarde, un cœur qui ressent."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Un trait volontairement brut, presque dessiné à la main, loin des logos trop lisses."
+   ],
+   [
+    "03",
+    "Création",
+    "Un œil cornu qui abrite un cœur, et un mot « happy » au tracé libre."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Rouge, sombre, blanc et monochrome : la même énergie sur chaque fond."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/happy-propaganda/happy-blanc.webp",
+   "/assets/img/works/happy-propaganda/happy-dark-mono.webp",
+   "/assets/img/works/happy-propaganda/happy-dark.webp",
+   "/assets/img/works/happy-propaganda/happy-rouge.webp",
+   "/assets/img/works/happy-propaganda/logo-happy-u.webp"
+  ],
+  "fond": "#212121"
+ },
+ {
+  "url": "projet-first-touch.html",
+  "slug": "first-touch",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "First Touch",
+  "sous": "Un logo stable et dynamique pour une agence de joueurs et joueuses de football",
+  "desc": [
+   "First Touch est une agence qui accompagne des joueurs et joueuses de football. Elle voulait un logo stable et dynamique, avec les codes d'un logo de sport, décliné en deux versions : une claire et simple, une plus travaillée."
+  ],
+  "meta": {
+   "Destiné à": "First Touch",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/first-touch.svg",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Comprendre le métier d'agent et les attentes des joueurs accompagnés."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Des initiales imbriquées et une inclinaison qui évoque la vitesse."
+   ],
+   [
+    "03",
+    "Création",
+    "Un monogramme FT géométrique, solide comme un écusson."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Une version claire et sobre, une version en dégradé pour les réseaux."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/first-touch/ft-gradient.webp",
+   "/assets/img/works/first-touch/ft-icon-light.webp",
+   "/assets/img/works/first-touch/ft-logo-agency.webp"
+  ],
+  "fond": "linear-gradient(140deg, #01cdf1 0%, #0d62f7 45%, #4b54fb 100%)",
+  "logo_carte": "/assets/img/clients/blanc/first-touch.svg"
+ },
+ {
+  "url": "projet-le-charles.html",
+  "slug": "le-charles",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Le Charles",
+  "sous": "Un cafard et une licorne pour le logo d'un nouveau bar-restaurant nantais",
+  "desc": [
+   "Le Charles est un bar-restaurant situé en périphérie nantaise. Pour son ouverture, il fallait un logo qui le représente avec deux animaux inattendus : un cafard et une licorne."
+  ],
+  "meta": {
+   "Destiné à": "Le Charles",
+   "Réalisé par": "Frostbird",
+   "Date": "2024"
+  },
+  "date": "2024",
+  "logo": "/assets/img/clients/couleur/le-charles.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Comprendre l'humour du lieu et le sens de ce duo improbable."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Faire cohabiter les deux animaux dans une seule silhouette."
+   ],
+   [
+    "03",
+    "Création",
+    "Une licorne enroulée, à l'allure d'emblème, avec son cafard bien caché."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Mises en situation pour l'enseigne et les supports du bar."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/le-charles/charles-mockup.webp",
+   "/assets/img/works/le-charles/logo-le-charles-u.webp"
+  ],
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-oh-damned.html",
+  "slug": "oh-damned",
+  "cat": "branding",
+  "tag": "Branding",
+  "titre": "Oh Damned",
+  "sous": "Une direction artistique douce et réconfortante pour une nouvelle marque de cookies parisienne",
+  "desc": [
+   "Une direction artistique douce et réconfortante pour une nouvelle marque de cookies parisienne",
+   "Oh Damned est une nouvelle marque de cookies à Paris. Elle voulait une direction artistique simple, épurée et réconfortante, qui attire autant les plus jeunes que les gourmands plus âgés, avec un vrai effet de douceur et de confort."
+  ],
+  "meta": {
+   "Destiné à": "Oh Damned",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/oh-damned.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Définir le ton : gourmand, doux, et accessible à tous les âges."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Des formes arrondies et des bruns chauds, comme une pâte à cookie."
+   ],
+   [
+    "03",
+    "Création",
+    "Un cookie dessiné simplement et un nom aux lettres généreuses."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Brun, crème, sombre : une palette qui donne envie de croquer."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/oh-damned/logo-oh-damned-u.webp",
+   "/assets/img/works/oh-damned/od-brun-fonce.webp",
+   "/assets/img/works/oh-damned/od-brun.webp",
+   "/assets/img/works/oh-damned/od-cream.webp",
+   "/assets/img/works/oh-damned/od-dark-outline-big.webp",
+   "/assets/img/works/oh-damned/od-dark.webp"
+  ],
+  "fond": "#6e5b4f"
+ },
+ {
+  "url": "projet-gomu-californian.html",
+  "slug": "gomu-californian",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Gomu Californian",
+  "sous": "Une gamme de burgers à l'américaine, mise en valeur avec un style rétro",
+  "desc": [
+   "La gamme Californian de Gomu est un menu de burgers inspirés des États-Unis : des produits simples, économiques mais terriblement efficaces en bouche. Toute la campagne les met en valeur avec un style rétro et américain."
+  ],
+  "meta": {
+   "Destiné à": "Gomu",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/gomu-burger.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Lancer une nouvelle gamme et la rendre désirable dès le premier regard."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Un univers rétro américain : typographies généreuses, couleurs franches."
+   ],
+   [
+    "03",
+    "Création",
+    "Une affiche par burger, et une affiche collection pour toute la gamme."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Formats restaurant et réseaux sociaux pour toute la durée de la campagne."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/gomu-californian/cal-californians.webp",
+   "/assets/img/works/gomu-californian/cal-cheese.webp",
+   "/assets/img/works/gomu-californian/cal-collection.webp",
+   "/assets/img/works/gomu-californian/cal-jalapeno-1.webp",
+   "/assets/img/works/gomu-californian/cal-jalapeno-2.webp",
+   "/assets/img/works/gomu-californian/p16.webp"
+  ],
+  "fond": "#4f2216"
+ },
+ {
+  "url": "projet-gomu-affiches.html",
+  "slug": "gomu-affiches",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Gomu — affiches",
+  "sous": "Quatre campagnes d'affichage pour les restaurants Gomu, quatre univers",
+  "desc": [
+   "Pour ses restaurants, Gomu enchaîne les temps forts : les 24 Heures du Mans, une nouvelle Bubble Waffle pour l'été, une campagne autour de la culture coréenne et une gamme relevée au jalapeño. À chaque fois, une affiche qui garde l'ADN asiatique de la marque tout en créant un univers propre à la campagne."
+  ],
+  "meta": {
+   "Destiné à": "Gomu",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/gomu.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Un temps fort, un produit ou un menu à mettre en avant, et une date de lancement."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Un univers par campagne : Tokyo Drift, fraîcheur d'été, culture coréenne, piment."
+   ],
+   [
+    "03",
+    "Composition",
+    "Les produits au premier plan, les offres lisibles, la marque toujours visible."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Retouche des produits, puis formats restaurant et réseaux sociaux."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/gomu-affiches/gomu-waffle.webp",
+   "/assets/img/works/gomu-affiches/p17.webp",
+   "/assets/img/works/gomu-affiches/p19.webp",
+   "/assets/img/works/gomu-affiches/p20.webp",
+   "/assets/img/works/gomu-affiches/p21.webp"
+  ],
+  "fond": "#232342"
+ },
+ {
+  "url": "projet-chikin-bang-affiches.html",
+  "slug": "chikin-bang-affiches",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Chikin Bang — affiches",
+  "sous": "Des affiches colorées, pleines d'informations et de fantaisie",
+  "desc": [
+   "Les affiches des dernières campagnes du restaurant Chikin Bang, sucrées comme salées. Une direction artistique colorée, des affiches remplies d'informations et beaucoup de fantaisie, fidèles à l'esprit pop coréen de la marque."
+  ],
+  "meta": {
+   "Destiné à": "Chikin Bang",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/chikin-bang.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Une campagne par temps fort : nouveaux burgers, Pâques, cheddar…"
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "La pop coréenne de Chikin Bang : couleurs saturées et typographies joyeuses."
+   ],
+   [
+    "03",
+    "Composition",
+    "Beaucoup d'informations, mais une lecture évidente : produit, offre, marque."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Formats restaurant et réseaux pour chaque campagne."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/chikin-bang-affiches/chikin-cheddar.webp",
+   "/assets/img/works/chikin-bang-affiches/chikin-korean-burgers.webp",
+   "/assets/img/works/chikin-bang-affiches/chikin-paques.webp",
+   "/assets/img/works/chikin-bang-affiches/p23.webp"
+  ],
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-birdz-menu.html",
+  "slug": "birdz-menu",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Birdz — menu",
+  "sous": "Un menu fidèle à l'univers des restaurants de poulet de Nashville",
+  "desc": [
+   "Le menu du restaurant Birdz devait coller à l'univers de la marque, inspirée des restaurants de poulet américains façon Nashville. L'objectif : un menu qui reprend tous les codes de la marque."
+  ],
+  "meta": {
+   "Destiné à": "Birdz Hot Chicken",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/birdz.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Présenter toute la carte de façon claire, avant l'ouverture du restaurant."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Les codes Birdz : le bleu, le blanc, et l'esprit Nashville."
+   ],
+   [
+    "03",
+    "Mise en page",
+    "Une lecture rapide au comptoir : catégories, prix, menus."
+   ],
+   [
+    "04",
+    "Impression",
+    "Fichiers prêts pour l'imprimeur, déclinés sur plusieurs supports."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/birdz-menu/birdz-menu-1.webp",
+   "/assets/img/works/birdz-menu/birdz-menu-2.webp",
+   "/assets/img/works/birdz-menu/birdz-menu-3.webp",
+   "/assets/img/works/birdz-menu/birdz-menu-4.webp",
+   "/assets/img/works/birdz-menu/birdz-menu-5.webp",
+   "/assets/img/works/birdz-menu/birdz-menu-6.webp"
+  ],
+  "fond": "#b3cad9"
+ },
+ {
+  "url": "projet-chikin-bang-packaging.html",
+  "slug": "chikin-bang-packaging",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Chikin Bang — packaging",
+  "sous": "De nouveaux packagings pour les corndogs et les wings, en pop coréenne",
+  "desc": [
+   "Chikin Bang, restaurant de street food coréenne, voulait de nouveaux packagings pour ses corndogs et ses wings, en gardant le style pop coréen de l'identité de ses restaurants."
+  ],
+  "meta": {
+   "Destiné à": "Chikin Bang",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/chikin-bang.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Renouveler les emballages sans trahir l'identité des restaurants."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Le style pop coréen de la marque, appliqué au packaging."
+   ],
+   [
+    "03",
+    "Création",
+    "Un motif commun pour les corndogs et les wings, facile à reconnaître."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Quatre couleurs (jaune, rouge, bleu, violet) pour toute la gamme."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/chikin-bang-packaging/cp-corndog-bleu.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-corndog-jaune.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-corndog-rouge.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-corndog-violet.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-wings-bleu.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-wings-jaune.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-wings-rouge.webp",
+   "/assets/img/works/chikin-bang-packaging/cp-wings-violet.webp"
+  ],
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-somar.html",
+  "slug": "somar",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Somar",
+  "sous": "Une carte refaite de zéro pour un restaurant de la mer sur la côte bauloise",
+  "desc": [
+   "Le Somar est un restaurant de produits de la mer sur la côte bauloise. Sa carte était à refaire entièrement pour entrer dans un style plus moderne : des couleurs proches de la carte d'origine, mais une mise en page plus actuelle."
+  ],
+  "meta": {
+   "Destiné à": "Le Somar",
+   "Réalisé par": "Frostbird",
+   "Date": "2026"
+  },
+  "date": "2026",
+  "logo": "/assets/img/clients/couleur/somar.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Moderniser la carte sans perdre les repères des habitués."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Garder les couleurs d'origine, mais les utiliser plus franchement."
+   ],
+   [
+    "03",
+    "Mise en page",
+    "Une carte complète, organisée pour une lecture facile à table."
+   ],
+   [
+    "04",
+    "Impression",
+    "Fichiers prêts pour l'imprimeur et maquette de présentation."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/somar/somar-menu-1.webp",
+   "/assets/img/works/somar/somar-menu-2.webp",
+   "/assets/img/works/somar/somar-mockup.webp"
+  ],
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-deezer.html",
+  "slug": "deezer",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Deezer — motion design",
+  "sous": "Une animation haute en couleur, en mouvement et en profondeur",
+  "desc": [
+   "Un motion design pour Deezer Premium : une animation haute en couleur, en mouvement et en profondeur, à l'image de ce que partage Deezer. Tout a été créé pour cette animation, y compris la musique."
+  ],
+  "meta": {
+   "Destiné à": "Deezer Premium",
+   "Réalisé par": "Frostbird",
+   "Date": "2021"
+  },
+  "date": "2021",
+  "logo": "/assets/img/clients/couleur/deezer.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Donner envie de passer à Premium, en quelques secondes."
+   ],
+   [
+    "02",
+    "Storyboard",
+    "Un enchaînement de scènes colorées, rythmées comme un morceau."
+   ],
+   [
+    "03",
+    "Animation",
+    "Couleurs, mouvement et profondeur, créés de A à Z."
+   ],
+   [
+    "04",
+    "Son",
+    "Une musique composée spécialement pour l'animation."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/deezer/deezer-motion.mp4"
+  ],
+  "fond": "#c8b3d9",
+  "affiche_video": "/assets/img/works/deezer/deezer-motion-affiche.webp",
+  "legende_video": "L'animation complète — musique composée pour le film"
+ },
+ {
+  "url": "projet-uefa-youth-league.html",
+  "slug": "uefa-youth-league",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "UEFA Youth League",
+  "sous": "Les visuels de match d'un parcours historique en coupe d'Europe",
+  "desc": [
+   "Tom Mabon, gardien de l'équipe jeunes du FC Nantes, a fait confiance à Frostbird pour ses visuels de match pendant leur parcours historique en coupe d'Europe, tout comme ses coéquipiers Louis Leroux et Mathis Philippe. Un visuel pour chaque rencontre."
+  ],
+  "meta": {
+   "Destiné à": "Tom Mabon, Louis Leroux & Mathis Philippe (FC Nantes)",
+   "Réalisé par": "Frostbird",
+   "Date": "2024"
+  },
+  "date": "2024",
+  "logo": "/assets/img/clients/couleur/youth-league.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Un visuel par match, publié avant chaque rencontre."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Chaque adversaire, chaque ville a sa propre ambiance."
+   ],
+   [
+    "03",
+    "Création",
+    "Le joueur en héros, entouré des références du match."
+   ],
+   [
+    "04",
+    "Diffusion",
+    "Formats stories et publications, livrés avant le coup d'envoi."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/uefa-youth-league/p25.webp",
+   "/assets/img/works/uefa-youth-league/youth-eiffel.webp",
+   "/assets/img/works/uefa-youth-league/youth-finale.webp",
+   "/assets/img/works/uefa-youth-league/youth-olympiakos.webp"
+  ],
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-championnat-de-france.html",
+  "slug": "championnat-de-france",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Championnat de France",
+  "sous": "Des visuels pour présenter la nouvelle saison de Ligue 1",
+  "desc": [
+   "Ces visuels présentent la nouvelle saison de Ligue 1 McDonald's. On y retrouve l'identité des clubs et des villes à travers les couleurs, les joueurs et les références visuelles."
+  ],
+  "meta": {
+   "Destiné à": "Création personnelle",
+   "Réalisé par": "Frostbird",
+   "Date": "2025"
+  },
+  "date": "2025",
+  "logo": "/assets/img/clients/couleur/ligue-1.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Idée",
+    "Présenter la saison à travers ce qui fait l'identité de chaque club."
+   ],
+   [
+    "02",
+    "Recherches",
+    "Couleurs, joueurs, monuments et références propres à chaque ville."
+   ],
+   [
+    "03",
+    "Création",
+    "Des compositions riches, où chaque détail renvoie au club."
+   ],
+   [
+    "04",
+    "Déclinaisons",
+    "Une série cohérente, pensée pour les réseaux."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/championnat-de-france/cdf-cowboy.webp",
+   "/assets/img/works/championnat-de-france/cdf-greenwood.webp",
+   "/assets/img/works/championnat-de-france/cdf-saison.webp",
+   "/assets/img/works/championnat-de-france/p26.webp"
+  ],
+  "fond": "#141312"
+ },
+ {
+  "url": "projet-ilan-djadja.html",
+  "slug": "ilan-djadja",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Ilan Djadja",
+  "sous": "Photos et visuels de match pour un joueur U19 National",
+  "desc": [
+   "Ilan joue en U19 National. Frostbird le photographie pendant ses matchs et réalise des visuels pour tous ses rendez-vous du week-end face à de gros clubs, notamment l'OL."
+  ],
+  "meta": {
+   "Destiné à": "Ilan Djadja",
+   "Réalisé par": "Frostbird",
+   "Date": "2025 – 2026"
+  },
+  "date": "2025 – 2026",
+  "logo": "/assets/img/clients/couleur/ilan-73.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Accompagner l'image d'un joueur qui vise un contrat professionnel."
+   ],
+   [
+    "02",
+    "Photographie",
+    "Des photos prises en match, la matière première des visuels."
+   ],
+   [
+    "03",
+    "Création",
+    "Un visuel pour chaque affiche du week-end, dans une ligne reconnaissable."
+   ],
+   [
+    "04",
+    "Diffusion",
+    "Formats prêts pour ses réseaux, livrés avant chaque rencontre."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/ilan-djadja/ilan-auxerre.webp",
+   "/assets/img/works/ilan-djadja/ilan-dfco.webp",
+   "/assets/img/works/ilan-djadja/ilan-dijon-asptt.webp",
+   "/assets/img/works/ilan-djadja/ilan-metz.webp",
+   "/assets/img/works/ilan-djadja/ilan-saintpriest.webp",
+   "/assets/img/works/ilan-djadja/p27.webp"
+  ],
+  "fond": "#423423"
+ },
+ {
+  "url": "projet-europa-league.html",
+  "slug": "europa-league",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Europa League",
+  "sous": "Deux visuels de coupe d'Europe pour un joueur de l'Olympique de Marseille",
+  "desc": [
+   "Quentin Merlin, alors joueur de l'Olympique de Marseille, a demandé deux visuels pour ses matchs de coupe d'Europe contre l'Atalanta Bergame et le Shakhtar Donetsk. Deux créations bien différentes, pour deux affiches européennes."
+  ],
+  "meta": {
+   "Destiné à": "Quentin Merlin",
+   "Réalisé par": "Frostbird",
+   "Date": "2024"
+  },
+  "date": "2024",
+  "logo": "/assets/img/clients/couleur/europa-league.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Deux matchs européens, deux visuels à publier avant chaque rencontre."
+   ],
+   [
+    "02",
+    "Direction artistique",
+    "Une ambiance propre à chaque adversaire."
+   ],
+   [
+    "03",
+    "Création",
+    "Le joueur au centre, mis en scène dans l'univers de la compétition."
+   ],
+   [
+    "04",
+    "Diffusion",
+    "Formats réseaux livrés avant le coup d'envoi."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/europa-league/europa-shakhtar.webp",
+   "/assets/img/works/europa-league/p28.webp"
+  ],
+  "fond": "#4f2e16"
+ },
+ {
+  "url": "projet-aiman.html",
+  "slug": "aiman",
+  "cat": "design",
+  "tag": "Design graphique",
+  "titre": "Aïman",
+  "sous": "Photos et visuels de match pour un joueur U19 National",
+  "desc": [
+   "Aïman joue en U19 National. Frostbird le photographie pendant ses matchs et réalise des visuels pour tous ses rendez-vous du week-end face à de gros clubs, notamment le PSG."
+  ],
+  "meta": {
+   "Destiné à": "Aïman",
+   "Réalisé par": "Frostbird",
+   "Date": "2025 – 2026"
+  },
+  "date": "2025 – 2026",
+  "logo": "/assets/img/clients/couleur/afc-creil.webp",
+  "grad": "",
+  "steps": [
+   [
+    "01",
+    "Brief",
+    "Accompagner l'image d'un joueur qui vise un contrat professionnel."
+   ],
+   [
+    "02",
+    "Photographie",
+    "Des photos prises en match, la matière première des visuels."
+   ],
+   [
+    "03",
+    "Création",
+    "Un visuel pour chaque affiche du week-end, dans une ligne reconnaissable."
+   ],
+   [
+    "04",
+    "Diffusion",
+    "Formats prêts pour ses réseaux, livrés avant chaque rencontre."
+   ]
+  ],
+  "images": [
+   "/assets/img/works/aiman/aiman-amiens.webp",
+   "/assets/img/works/aiman/aiman-orleans.webp",
+   "/assets/img/works/aiman/aiman-quevilly.webp",
+   "/assets/img/works/aiman/aiman-racing.webp",
+   "/assets/img/works/aiman/aiman-sarcelles.webp",
+   "/assets/img/works/aiman/p29.webp"
+  ],
+  "fond": "#d9b3b5"
+ },
+ {
+  "cat": "branding",
+  "cats": [
+   "branding",
+   "web"
+  ],
+  "slug": "frostbird",
+  "titre": "Frostbird",
+  "sous": "L'identité complète de l'agence : un soleil dont un rayon s'étire comme une aile",
+  "tag": "Branding · Web",
+  "date": "Octobre 2026",
+  "grad": "linear-gradient(135deg, #3B0016, #F92323)",
+  "logo": "/assets/img/clients/couleur/frostbird.webp",
+  "images": [
+   "/assets/img/works/frostbird/fb-1-libre-creme-bordeaux.webp",
+   "/assets/img/works/frostbird/fb-2-cadre-rouge-bordeaux.webp",
+   "/assets/img/works/frostbird/fb-3-libre-rouge-creme.webp",
+   "/assets/img/works/frostbird/fb-4-cadre-bordeaux-creme.webp",
+   "/assets/img/works/frostbird/fb-5-badge-creme-rouge.webp",
+   "/assets/img/works/frostbird/fb-6-badge-bordeaux-rouge.webp"
+  ],
+  "url": "projet-frostbird.html",
+  "meta": {
+   "Date": "Octobre 2026",
+   "Destiné à": "Frostbird",
+   "Réalisé par": "Paul Hivert",
+   "Charte": "V1.0 — 21 pages"
+  },
+  "desc": [
+   "Frostbird est l'agence créative au sein de laquelle je mène une partie de mes projets — branding, design graphique, web & apps, photographie. Le nom joue sur un contraste : frost, le givre, et un soleil rouge vif. Le froid du nom, la chaleur du signe. Au centre du soleil, un œil : on observe avant de dessiner.",
+   "Travailler sa propre marque est l'exercice le plus ingrat qui soit — aucun client pour trancher. J'ai pris le sujet de bout en bout, du premier croquis du picto jusqu'à la charte de vingt-et-une pages, puis sa mise à l'épreuve sur le site."
+  ],
+  "steps": [
+   [
+    "01",
+    "Le signe",
+    "Un soleil dont un rayon s'échappe vers la droite : chaque projet doit décoller. Trois versions — libre, cadre et badge — et trois variantes pour les cas où la hauteur manque ou le picto doit tenir seul."
+   ],
+   [
+    "02",
+    "La palette",
+    "Trois couleurs, pas une de plus. Le bordeaux remplace le noir, le crème remplace le blanc, le rouge donne le signal. Dosage 45/40/15, contrastes vérifiés : 14,1:1 pour le texte courant, le rouge réservé aux titres."
+   ],
+   [
+    "03",
+    "La charte",
+    "Construction au module de l'œil, zone de protection, tailles minimales jusqu'au favicon de 16 px, les dix-huit associations autorisées — et les interdits, pour que personne ne recompose le logo à la main."
+   ],
+   [
+    "04",
+    "Le site",
+    "La charte passe à l'écran : variante horizontale en en-tête, filet bordeaux de 2 px entre les blocs, grain à 4,5 % qui donne au numérique la matière d'une impression. Ni ombres portées, ni dégradés."
+   ]
+  ],
+  "site": "https://www.frostbird.fr",
+  "fond": "linear-gradient(135deg, #3B0016, #F92323)"
+ }
+]
