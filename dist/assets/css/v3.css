@@ -569,3 +569,99 @@ body.lb-open{overflow:hidden}
 
 /* le parallaxe suit la souris ; coupé si l'utilisateur limite les animations */
 @media(prefers-reduced-motion:reduce){.pane{transition:none}}
+
+
+/* ====================================================================
+   Téléphone et petites tablettes
+   --------------------------------------------------------------------
+   Relevé sur un écran de 375 px avant correction : la zone de texte ne
+   faisait que 303 px — 72 px, soit un cinquième de l'écran, partaient en
+   marges. L'en-tête collant n'avait aucun fond et passait par-dessus les
+   cartes et les titres dès qu'on faisait défiler. Et le rythme vertical du
+   bureau (jusqu'à 176 px entre deux sections) s'appliquait tel quel, ce qui
+   laissait des vides de plus d'un quart de l'écran.
+   ==================================================================== */
+
+/* ---- L'en-tête cesse de traverser le contenu ----
+   Un fond crème translucide et flouté : invisible en haut de page, puisqu'il
+   a la couleur du papier, et il devient une barre dépolie dès que du contenu
+   passe dessous. Pas de script : c'est la couleur qui fait le travail. */
+@media(max-width:1000px){
+  /* ---- Les annotations du héros ----
+     Elles tiennent dans les marges laissées par le portrait. Celui-ci est
+     plafonné à 36 rem : en dessous de 1000 px il ne reste plus que 77 px de
+     chaque côté pour des notes qui en demandent 168, et le texte passait
+     sous la photo, gris sur gris. Le bloc téléphone les masquait déjà ;
+     c'est toute la plage qui en avait besoin. */
+  .note{display:none}
+
+  header{padding-block:1rem;background:rgba(247,245,241,.82);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  /* La cible tactile fait 44 px, pas les 20 px du trait dessiné. */
+  .burger{padding:.75rem;margin-right:-.75rem}
+}
+
+@media(max-width:620px){
+  /* ---- On récupère la largeur perdue en marges ---- */
+  .wrap{width:min(76rem,100% - 2.5rem)}
+
+  /* ---- Le héros ----
+     Le titre éclaté s'appuie sur les deux bords : à 22 px il flottait au
+     milieu d'une ligne trop longue. */
+  html[data-titres="barconat"] .hero h1{font-size:clamp(1.75rem,7.6vw,2.4rem)}
+  .hero{padding-top:.5rem}
+
+  /* ---- Les logos clients ----
+     24 px de haut, c'était en dessous du lisible sur un téléphone. */
+  .bc-suite img{height:1.85rem;max-width:7rem}
+  .bc-suite{gap:2.2rem;padding-right:2.2rem}
+  .bande-clients{padding-block:2rem;margin-block:3rem 2rem}
+
+  /* ---- Le carrousel respire moins large ---- */
+  .carousel{padding-block:1rem 0}
+  .car-info{margin-top:1rem}
+  .car-foot{margin-top:1.2rem}
+  .car-lien{margin-top:1rem}
+
+  /* ---- Fiche projet et pied ---- */
+  .project-top{gap:2.2rem}
+  .facts{margin-top:0}
+  .pn{flex-direction:column;gap:1.6rem}
+  .pn a{max-width:100%}
+  .pn .next{text-align:left}
+  footer .wrap{flex-direction:column;align-items:flex-start;gap:1rem}
+  .foot-links{flex-wrap:wrap;gap:1rem 1.5rem}
+}
+
+/* ---- Le rythme vertical, à l'échelle du téléphone ----
+   Deux sections voisines totalisaient jusqu'à 228 px de vide sur un écran qui
+   en fait 812. Ramené à un tiers, les blocs s'enchaînent sans que l'écran se
+   vide entre deux. */
+@media(max-width:760px){
+  section{padding-block:clamp(3rem,7vh,4.5rem)}
+
+  /* ---- Les en-têtes de section s'empilent ----
+     Titre et chapô se partageaient la largeur : sur 303 px, « les projets »
+     tombait sur trois lignes à côté d'un paragraphe en colonne de 10 mots. */
+  .section-head{flex-direction:column;align-items:flex-start;gap:.85rem;
+    padding-bottom:1.3rem;margin-bottom:2.2rem}
+  .section-head p{max-width:none}
+
+  /* ---- Le titre ne doit plus passer sous la photo ----
+     L'orbite avait une hauteur écrite en dur (17,5 rem = 280 px) censée
+     épouser celle du portrait. Mesuré à 390 px de large, le portrait en fait
+     319 : il débordait de 39 px par le haut — il est calé en bas, en absolu —
+     et venait recouvrir la dernière ligne du titre.
+
+     Plutôt que de corriger le nombre, on l'enlève. Sous 760 px le portrait est
+     le seul enfant visible de l'orbite (les plaques sont masquées, les
+     annotations aussi) : il peut donc revenir dans le flux, et l'orbite prend
+     exactement sa hauteur, quelle que soit la largeur de l'écran. */
+  .orbit{height:auto}
+  .portrait{position:relative;left:auto;bottom:auto;translate:none;width:100%}
+
+  .metiers{margin-top:1.8rem}
+  .page-head{padding-bottom:clamp(2rem,6vh,3.5rem)}
+  .gallery figure{margin-bottom:1.2rem}
+  .works{gap:2.2rem 1.4rem}
+}
