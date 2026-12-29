@@ -163,10 +163,29 @@ def slide(p, i, d=0):
 </a>'''
 
 
-# Logos blancs du dossier clients : mesurés à une luminance médiane > 215, ils
+# Le nombre de projets était écrit en toutes lettres dans le héros ; il y est
+# resté à vingt-cinq pendant deux ajouts. Il se déduit maintenant des données.
+EN_LETTRES = {
+    24: 'Vingt-quatre', 25: 'Vingt-cinq', 26: 'Vingt-six', 27: 'Vingt-sept',
+    28: 'Vingt-huit', 29: 'Vingt-neuf', 30: 'Trente', 31: 'Trente et un',
+    32: 'Trente-deux', 33: 'Trente-trois', 34: 'Trente-quatre',
+    35: 'Trente-cinq',
+}
+
+
+# Logos clairs du dossier clients : mesurés à une luminance médiane > 215, ils
 # disparaîtraient sur le crème. Ils vont donc sur une bande sombre, qui sert
-# aussi de respiration entre le héros et les projets.
+# aussi de respiration entre le héros et les projets. Karucoco y entre avec sa
+# version en ligne — celle que sa charte destine aux bandeaux, aux en-têtes et
+# aux bracelets, « quand la hauteur manque » — et non avec son logo empilé, qui
+# serait servi ici bien en dessous de la taille minimale que la marque se donne.
+# Elle y est aplatie en crème, comme les autres marques de la bande : ses trois
+# couleurs en faisaient la seule tache vive d'une rangée de logos clairs. Les
+# réserves des anneaux sont conservées, donc les C restent ouverts et le nom se
+# lit encore à 102 px de large. Le logo de la fiche et de la carte, lui, garde
+# ses couleurs.
 CLIENTS_BLANCS = [
+    ('karucoco-ligne', 'Karucoco Parc'),
     ('ligue-1', 'Ligue 1'), ('europa-league', 'UEFA Europa League'),
     ('youth-league', 'UEFA Youth League'),
     ('climatek', 'Climatek Caraïbes'), ('le-charles', 'Le Charles'),
@@ -192,6 +211,12 @@ METHODE = [
 # diapositive (pos = 0 côté script), il suffit donc de faire tourner la liste.
 OUVERTURE = 'frostbird'
 
+# Le carrousel est circulaire : la carte posée juste à gauche de l'ouverture
+# est la dernière de l'anneau. Pour placer un projet à côté de Frostbird on le
+# met donc en queue, et non devant. Cela ne concerne que l'accueil : DATA garde
+# son ordre, qui commande les pages de catégorie et les liens précédent/suivant.
+AVANT_OUVERTURE = 'karucoco'
+
 
 def build_home():
     d = 0
@@ -200,6 +225,9 @@ def build_home():
     # propre, qui sert aux pages de catégorie et aux liens précédent/suivant.
     depart = next((i for i, p in enumerate(DATA) if p['slug'] == OUVERTURE), 0)
     anneau = DATA[depart:] + DATA[:depart]
+    voisin = next((p for p in anneau if p['slug'] == AVANT_OUVERTURE), None)
+    if voisin:
+        anneau = [p for p in anneau if p is not voisin] + [voisin]
     slides = ''.join(slide(p, i) for i, p in enumerate(anneau))
 
     suite = ''.join(
@@ -287,7 +315,7 @@ def build_home():
         <span class="stack"><i style="background-image:url(assets/img/fb/clients/couleur/raffine.webp)"></i><i style="background-image:url(assets/img/fb/clients/couleur/gomu.webp)"></i><i style="background-image:url(assets/img/fb/clients/couleur/birdz.webp)"></i><i style="background-image:url(assets/img/fb/clients/couleur/deezer.webp)"></i><i class="more">+</i></span>
       </p>
       <p class="note note--r"><span class="ast">✦</span><span class="rule"></span>
-        <b>Vingt-cinq projets livrés</b>De la marque locale au club de Ligue 1.
+        <b>{EN_LETTRES[len(DATA)]} projets livrés</b>De la marque locale au club de Ligue 1.
       </p>
     </div>
     <p class="lede">Directeur artistique et chef de projets, entre La Baule, Nantes
